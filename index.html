@@ -5,37 +5,45 @@
 <meta name="description" content="人工智能、机器学习、生成式 AI 与智能体工程中文学习资源导航">
 <title>Everything AI/ML · 中文学习导航</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#26334c;--text:#edf2ff;--muted:#9eabc2;--accent:#8bb8ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b4b 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:1120px;margin:auto;padding:44px 22px 80px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.12em;font-weight:700}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:14px 0}p{color:var(--muted)}.lead{font-size:18px;max-width:760px}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.stat,.card{background:#121a2dcc;border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{display:block;font-size:22px}
-.search{width:100%;padding:15px 17px;border-radius:12px;border:1px solid var(--line);background:#0e1729;color:var(--text);font-size:16px;margin:18px 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:13px}.card h2{font-size:17px;margin:0 0 6px}.card p{font-size:14px;margin:0}.tag{display:inline-block;color:#b9d3ff;background:#1c3152;border-radius:999px;padding:3px 9px;font-size:12px;margin-bottom:9px}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.notice{border-left:3px solid var(--accent);padding:10px 15px;background:#101b30;margin:28px 0;border-radius:0 10px 10px 0}
-footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:var(--muted);font-size:13px}
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#26334c;--text:#edf2ff;--muted:#9eabc2;--accent:#8bb8ff;--green:#8de0bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b4b 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0b1020eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.bar{max-width:1440px;margin:auto;padding:12px 22px;display:flex;gap:16px;align-items:center}.brand{font-weight:750;white-space:nowrap}.brand span{color:var(--accent)}.search{flex:1;min-width:120px;padding:11px 14px;border-radius:11px;border:1px solid var(--line);background:#111a2b;color:var(--text);font:inherit}.count{color:var(--muted);font-size:12px;white-space:nowrap}
+.wrap{max-width:1440px;margin:auto;padding:42px 22px 80px}.hero{padding:30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#172747cc,#121a2dcc);margin-bottom:28px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.14em;font-weight:750}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.1;margin:12px 0}.hero p{color:var(--muted);max-width:780px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.stat{padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#0d1729}.stat b{font-size:20px;display:block}.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px}.side{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;padding:12px;border:1px solid var(--line);border-radius:16px;background:#10192a}.side a{display:block;padding:6px 9px;border-radius:8px;color:var(--muted);font-size:13px;text-decoration:none}.side a:hover{background:#1b2b46;color:var(--text)}.section{margin:0 0 34px;scroll-margin-top:90px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px}.section h2{font-size:22px;margin:0}.section-desc{color:var(--muted);font-size:13px;margin:4px 0 0}.pill{color:var(--green);font-size:12px;white-space:nowrap}.subhead{font-size:14px;color:#b9c9e4;margin:18px 0 9px}.resources{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}.resource{display:flex;flex-direction:column;gap:6px;min-height:112px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#121a2d;text-decoration:none;color:var(--text);transition:.15s}.resource:hover{border-color:#6c9ee8;background:#17243b;transform:translateY(-1px)}.rt{font-weight:650;font-size:13px;line-height:1.45}.rd{font-size:12px;color:var(--muted);line-height:1.5}.meta{margin-top:auto;display:flex;justify-content:space-between;gap:8px;color:#8293ae;font-size:11px}.tag{color:#a9c9ff;background:#1b3152;padding:2px 7px;border-radius:99px}.empty{color:var(--muted);padding:30px;text-align:center}.notice{border-left:3px solid var(--accent);padding:11px 15px;background:#101b30;margin:26px 0;color:var(--muted);font-size:13px}.notice b{color:var(--text)}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:var(--muted);font-size:13px}a{color:var(--accent)}.mobile-nav{display:none}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:relative;top:auto;max-height:220px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.bar{flex-wrap:wrap}.search{order:3;flex-basis:100%}.count{margin-left:auto}}
+@media(max-width:520px){.wrap{padding:24px 14px 60px}.hero{padding:21px}.side{grid-template-columns:1fr 1fr}.resources{grid-template-columns:1fr}.section h2{font-size:19px}}
 </style>
 </head>
-<body><main class="wrap">
-<div class="eyebrow">OPEN LEARNING MAP · 中文版</div>
-<h1>Everything <span style="color:#8bb8ff">AI/ML</span></h1>
-<p class="lead">一份面向人工智能、机器学习、生成式 AI 与智能体工程的中文学习资源地图。保留原始资料链接，逐步补充中文解释、学习顺序与实践入口。</p>
-<div class="stats"><div class="stat"><b>33</b><span>上游主题板块</span></div><div class="stat"><b>339</b><span>上游资源条目</span></div><div class="stat"><b>持续更新</b><span>对照上游维护</span></div></div>
-<input class="search" id="q" placeholder="搜索主题，例如：机器学习、RAG、智能体、MLOps…" aria-label="搜索主题">
-<h2>知识地图</h2>
-<section class="grid" id="topics">
-<article class="card"><span class="tag">基础</span><h2>AI/ML 核心概念</h2><p>监督学习、无监督学习、强化学习、深度学习、NLP、计算机视觉与聚类等。</p></article>
-<article class="card"><span class="tag">基础</span><h2>AI/ML 基础模块</h2><p>数学基础、Python、数据预处理、特征工程、损失函数、优化与模型评估。</p></article>
-<article class="card"><span class="tag">学习路线</span><h2>AI/ML 学习路线</h2><p>从 Python 与数学基础出发，逐步进入机器学习、深度学习、实践、专项方向与 MLOps。</p></article>
-<article class="card"><span class="tag">生成式 AI</span><h2>生成式 AI：基础与进阶</h2><p>大语言模型、Transformer、多模态模型、模型训练与应用开发。</p></article>
-<article class="card"><span class="tag">工程实践</span><h2>提示词工程、RAG 与微调</h2><p>提示词设计、检索增强生成、数据准备、模型微调与评测。</p></article>
-<article class="card"><span class="tag">智能体</span><h2>Agentic AI 与 MCP</h2><p>智能体架构、工具调用、记忆、编排、协议与自动化工作流。</p></article>
-<article class="card"><span class="tag">工程化</span><h2>MLOps / GenAIOps</h2><p>模型部署、监控、评估、版本管理、安全与成本优化。</p></article>
-<article class="card"><span class="tag">研究资源</span><h2>课程、书籍、论文与社区</h2><p>系统课程、认证、研究论文、技术博客、开源工具与实践题目。</p></article>
-</section>
-<div class="notice"><b>当前版本说明：</b>仓库已建立，中文导航首页为第一阶段骨架。完整 33 个板块与 339 项资源的逐条翻译、筛选功能和上游同步仍在建设中；不会把尚未完成的内容标记为已完成。</div>
-<footer>中文整理项目 · 上游作者与来源信息见 <a href="https://github.com/viveknaskar/everything-ai-ml">原始仓库</a> · <a href="https://github.com/Nottiaaa/everything-ai-ml-cn">GitHub 仓库</a></footer>
+<body>
+<header><div class="bar"><div class="brand">Everything <span>AI/ML</span> 中文版</div><input id="q" class="search" placeholder="搜索主题、资源、英文术语或关键词…" aria-label="搜索资源"><div class="count" id="count">正在加载资源…</div></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">OPEN LEARNING MAP · CHINESE EDITION</div><h1>AI / ML 学习资源地图</h1><p>把机器学习、生成式 AI、RAG、模型微调、智能体工程与 MLOps 的学习资源汇集在一处。主题导航已中文化，保留原始资源链接与英文原题，逐步补齐逐项中文译名和导读。</p><div class="stats"><div class="stat"><b id="snum">33</b><span>主题板块</span></div><div class="stat"><b id="rnum">339</b><span>原始资源</span></div><div class="stat"><b>可搜索</b><span>中英文关键词</span></div></div></section>
+<div class="layout"><nav class="side" id="nav" aria-label="主题目录"></nav><div id="content"><div class="empty">正在读取完整资源目录…</div></div></div>
+<div class="notice"><b>翻译说明：</b>所有 33 个主题、26 个子主题和 339 条上游资源已导入；目前主题名称和部分资源标题已翻译，尚未完成的资源保留英文原题，避免误译正式课程名、论文名或产品名。后续将继续补充逐条中文标题与简介。原始链接均指向资源发布方。</div>
+<footer>中文整理与导航 · 上游项目：<a href="https://github.com/viveknaskar/everything-ai-ml" target="_blank" rel="noopener">viveknaskar/everything-ai-ml</a> · <a href="https://github.com/Nottiaaa/everything-ai-ml-cn">本项目 GitHub</a> · 保留原项目 MIT 许可与作者署名</footer>
 </main>
 <script>
-const q=document.getElementById('q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>c.hidden=!c.innerText.toLowerCase().includes(v));});
-</script></body></html>
+let catalogue=null;
+const $=s=>document.querySelector(s);
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function render(q=""){
+ if(!catalogue)return;
+ const query=q.trim().toLowerCase();
+ const nav=[],sections=[];
+ let visible=0;
+ for(const sec of catalogue.sections){
+  const hits=sec.resources.filter(r=>!query||[r.title,r.titleZh,r.description,sec.title,sec.originalTitle,sec.description,...sec.subsections].join(" ").toLowerCase().includes(query));
+  if(query&&!hits.length)continue;
+  visible+=hits.length;
+  nav.push('<a href="#'+esc(sec.id)+'">'+esc(sec.title)+'</a>');
+  const cards=hits.map(r=>'<a class="resource" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer"><span class="rt">'+esc(r.titleZh||r.title)+'</span>'+(r.description?'<span class="rd">'+esc(r.description)+'</span>':'')+'<span class="meta"><span>'+esc(new URL(r.url).hostname.replace(/^www\./,""))+'</span><span>'+(r.titleTranslationStatus==="已翻译"?'<span class="tag">中文标题</span>':'英文原题')+' ↗</span></span></a>').join("");
+  const sub=sec.subsections.length?'<div class="subhead">'+sec.subsections.map(esc).join("　·　")+'</div>':"";
+  sections.push('<section class="section" id="'+esc(sec.id)+'"><div class="section-head"><div><h2>'+esc(sec.title)+'</h2><p class="section-desc">'+esc(sec.description)+'</p></div><span class="pill">'+hits.length+' 项资源</span></div>'+sub+'<div class="resources">'+cards+'</div></section>');
+ }
+ $("#nav").innerHTML=nav.join("");
+ $("#content").innerHTML=sections.join("")||'<div class="empty">没有找到匹配的资源。试试其他关键词。</div>';
+ $("#count").textContent=query?visible+" / "+catalogue.resourceCount+" 项资源":catalogue.resourceCount+" 项资源";
+}
+fetch("./data/catalogue.json").then(r=>{if(!r.ok)throw new Error("catalogue fetch failed");return r.json()}).then(data=>{catalogue=data;$("#snum").textContent=data.sectionCount;$("#rnum").textContent=data.resourceCount;render();}).catch(()=>{$("#content").innerHTML='<div class="empty">资源目录加载失败，请稍后刷新。</div>';});
+$("#q").addEventListener("input",e=>render(e.target.value));
+</script>
+</body></html>

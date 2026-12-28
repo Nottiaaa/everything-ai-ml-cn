@@ -268,14 +268,14 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "Google Agent Development Kit (ADK)",
+        heading: "Google 智能体开发套件（ADK）",
         resources: [
           { title: "Google ADK Documentation", url: "https://google.github.io/adk-docs/", description: "Google Agent Development Kit（ADK）官方文档。" },
           { title: "GitHub – google/adk-python", url: "https://github.com/google/adk-python", description: "Google 智能体开发套件（ADK）的 Python 软件开发工具包。" },
         ],
       },
       {
-        heading: "Agno (formerly Phidata)",
+        heading: "Agno（原名 Phidata）",
         resources: [
           { title: "Agno Documentation – Agents", url: "https://docs.agno.com/introduction/agents", description: "Agno 智能体框架文档，介绍 Agent 的构建与编排。" },
           { title: "GitHub – agno-agi/agno", url: "https://github.com/agno-agi/agno", description: "用于构建多智能体系统的轻量级框架。" },

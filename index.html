@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="人工智能、机器学习、生成式 AI 与智能体工程中文学习资源导航">
+<title>Everything AI/ML · 中文学习导航</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#26334c;--text:#edf2ff;--muted:#9eabc2;--accent:#8bb8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b4b 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:44px 22px 80px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.12em;font-weight:700}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:14px 0}p{color:var(--muted)}.lead{font-size:18px;max-width:760px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.stat,.card{background:#121a2dcc;border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{display:block;font-size:22px}
+.search{width:100%;padding:15px 17px;border-radius:12px;border:1px solid var(--line);background:#0e1729;color:var(--text);font-size:16px;margin:18px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:13px}.card h2{font-size:17px;margin:0 0 6px}.card p{font-size:14px;margin:0}.tag{display:inline-block;color:#b9d3ff;background:#1c3152;border-radius:999px;padding:3px 9px;font-size:12px;margin-bottom:9px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.notice{border-left:3px solid var(--accent);padding:10px 15px;background:#101b30;margin:28px 0;border-radius:0 10px 10px 0}
+footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow">OPEN LEARNING MAP · 中文版</div>
+<h1>Everything <span style="color:#8bb8ff">AI/ML</span></h1>
+<p class="lead">一份面向人工智能、机器学习、生成式 AI 与智能体工程的中文学习资源地图。保留原始资料链接，逐步补充中文解释、学习顺序与实践入口。</p>
+<div class="stats"><div class="stat"><b>33</b><span>上游主题板块</span></div><div class="stat"><b>339</b><span>上游资源条目</span></div><div class="stat"><b>持续更新</b><span>对照上游维护</span></div></div>
+<input class="search" id="q" placeholder="搜索主题，例如：机器学习、RAG、智能体、MLOps…" aria-label="搜索主题">
+<h2>知识地图</h2>
+<section class="grid" id="topics">
+<article class="card"><span class="tag">基础</span><h2>AI/ML 核心概念</h2><p>监督学习、无监督学习、强化学习、深度学习、NLP、计算机视觉与聚类等。</p></article>
+<article class="card"><span class="tag">基础</span><h2>AI/ML 基础模块</h2><p>数学基础、Python、数据预处理、特征工程、损失函数、优化与模型评估。</p></article>
+<article class="card"><span class="tag">学习路线</span><h2>AI/ML 学习路线</h2><p>从 Python 与数学基础出发，逐步进入机器学习、深度学习、实践、专项方向与 MLOps。</p></article>
+<article class="card"><span class="tag">生成式 AI</span><h2>生成式 AI：基础与进阶</h2><p>大语言模型、Transformer、多模态模型、模型训练与应用开发。</p></article>
+<article class="card"><span class="tag">工程实践</span><h2>提示词工程、RAG 与微调</h2><p>提示词设计、检索增强生成、数据准备、模型微调与评测。</p></article>
+<article class="card"><span class="tag">智能体</span><h2>Agentic AI 与 MCP</h2><p>智能体架构、工具调用、记忆、编排、协议与自动化工作流。</p></article>
+<article class="card"><span class="tag">工程化</span><h2>MLOps / GenAIOps</h2><p>模型部署、监控、评估、版本管理、安全与成本优化。</p></article>
+<article class="card"><span class="tag">研究资源</span><h2>课程、书籍、论文与社区</h2><p>系统课程、认证、研究论文、技术博客、开源工具与实践题目。</p></article>
+</section>
+<div class="notice"><b>当前版本说明：</b>仓库已建立，中文导航首页为第一阶段骨架。完整 33 个板块与 339 项资源的逐条翻译、筛选功能和上游同步仍在建设中；不会把尚未完成的内容标记为已完成。</div>
+<footer>中文整理项目 · 上游作者与来源信息见 <a href="https://github.com/viveknaskar/everything-ai-ml">原始仓库</a> · <a href="https://github.com/Nottiaaa/everything-ai-ml-cn">GitHub 仓库</a></footer>
+</main>
+<script>
+const q=document.getElementById('q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>c.hidden=!c.innerText.toLowerCase().includes(v));});
+</script></body></html>

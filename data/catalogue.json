@@ -20,7 +20,9 @@
           "url": "https://medium.com/@kodeinkgp/supervised-learning-a-comprehensive-guide-7032b34d5097",
           "description": "Comprehensive guide to supervised learning algorithms and use cases",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "系统介绍监督学习的基本原理、常见算法及典型应用场景。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Unsupervised Learning",
@@ -28,7 +30,9 @@
           "url": "https://cloud.google.com/discover/what-is-unsupervised-learning",
           "description": "Google Cloud's explainer on unsupervised learning techniques",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Google Cloud 对无监督学习方法及其适用场景的入门说明。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Reinforcement Learning",
@@ -36,7 +40,9 @@
           "url": "https://spinningup.openai.com/en/latest/user/introduction.html",
           "description": "OpenAI Spinning Up's introduction to reinforcement learning concepts",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "OpenAI Spinning Up 对强化学习核心概念与基本方法的介绍。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Deep Learning",
@@ -44,7 +50,9 @@
           "url": "https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial",
           "description": "DataCamp tutorial covering deep learning fundamentals",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "深度学习基础教程，介绍神经网络及其核心训练思想。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Neural Networks Series – 3Blue1Brown",
@@ -52,7 +60,9 @@
           "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
           "description": "Grant Sanderson's animated series that builds intuition from neural network basics, gradient descent and backpropagation to LLMs, transformers, attention and how LLMs store facts",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "通过动画建立直觉：从神经网络、梯度下降和反向传播，逐步延伸到大语言模型、Transformer、注意力机制及模型知识存储。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Natural Language Processing (NLP)",
@@ -60,7 +70,9 @@
           "url": "https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e",
           "description": "Beginner-friendly introduction to natural language processing",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "面向初学者的自然语言处理入门，帮助理解机器如何处理人类语言。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Computer Vision",
@@ -68,7 +80,9 @@
           "url": "https://www.geeksforgeeks.org/computer-vision/",
           "description": "GeeksforGeeks overview of computer vision fundamentals",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "计算机视觉基础概览，介绍图像理解与视觉任务的核心概念。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Generative Adversarial Networks (GANs)",
@@ -76,7 +90,9 @@
           "url": "https://aws.amazon.com/what-is/gan/",
           "description": "AWS explainer on how generative adversarial networks work",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "AWS 对生成对抗网络（GAN）原理及其生成机制的解释。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Dimensionality Reduction",
@@ -84,7 +100,9 @@
           "url": "https://scikit-learn.org/stable/modules/decomposition.html",
           "description": "Scikit-learn guide to PCA and other dimensionality reduction methods",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Scikit-learn 关于 PCA 等降维方法的官方文档。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Clustering Algorithms",
@@ -92,7 +110,9 @@
           "url": "https://scikit-learn.org/stable/modules/clustering.html",
           "description": "Scikit-learn documentation on clustering algorithms",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Scikit-learn 聚类算法文档，涵盖常见聚类方法及其使用方式。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Bayesian Inference",
@@ -100,7 +120,9 @@
           "url": "https://www.statlect.com/fundamentals-of-statistics/Bayesian-inference",
           "description": "StatLect lecture notes on Bayesian inference fundamentals",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "贝叶斯推断基础讲义，介绍先验、似然与后验概率之间的关系。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Time Series Analysis",
@@ -108,7 +130,9 @@
           "url": "https://otexts.com/fpp3/",
           "description": "Free online textbook on forecasting and time series analysis",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "免费在线教材，系统介绍时间序列分析与预测方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Self-Supervised Learning",
@@ -116,7 +140,9 @@
           "url": "https://lilianweng.github.io/posts/2021-05-31-self-supervised-learning/",
           "description": "Lilian Weng's deep dive into self-supervised learning methods",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "关于自监督学习方法的深入技术文章。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "MLU-Explain",
@@ -124,7 +150,9 @@
           "url": "https://mlu-explain.github.io",
           "description": "Interactive visual explanations of core ML concepts",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "通过交互式图示解释机器学习中的核心概念。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "CNN Explainer",
@@ -132,7 +160,9 @@
           "url": "https://poloclub.github.io/cnn-explainer/",
           "description": "In-browser interactive explainer for Convolutional Neural Networks",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "可在浏览器中交互操作的卷积神经网络（CNN）可视化讲解工具。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Transformer Explainer",
@@ -140,7 +170,9 @@
           "url": "https://poloclub.github.io/transformer-explainer/",
           "description": "Interactive visualization of the Transformer architecture",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "交互式展示 Transformer 架构及其内部计算过程。",
+          "descriptionTranslationStatus": "已翻译"
         }
       ]
     },
@@ -157,7 +189,9 @@
           "url": "https://gwthomas.github.io/docs/math4ml.pdf",
           "description": "UC Berkeley lecture notes covering the math foundations for ML",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "加州大学伯克利分校课程讲义，覆盖机器学习所需的数学基础。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Linear Algebra for ML – MIT OpenCourseWare",
@@ -165,7 +199,9 @@
           "url": "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/",
           "description": "MIT's full linear algebra course, free and self-paced",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "MIT 完整线性代数课程，可免费、自主安排进度学习。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Probability & Statistics – Stanford",
@@ -173,7 +209,9 @@
           "url": "https://www.youtube.com/watch?v=2MuDZIAzBMY&list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg",
           "description": "Stanford lecture series on probability and statistics",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "斯坦福大学概率与统计课程大纲及相关学习内容。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Calculus for Optimization – Khan Academy",
@@ -181,7 +219,9 @@
           "url": "https://www.khanacademy.org/math/multivariable-calculus",
           "description": "Khan Academy's free multivariable calculus course",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "可汗学院多元微积分课程，为理解优化算法提供数学基础。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Python for ML – Coursera",
@@ -189,7 +229,9 @@
           "url": "https://www.coursera.org/learn/ai-python-for-beginners",
           "description": "Coursera course teaching Python fundamentals for AI",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "通过 Coursera 学习面向人工智能与机器学习的 Python 编程基础。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Optimization Techniques",
@@ -197,7 +239,9 @@
           "url": "https://www.geeksforgeeks.org/optimization-algorithms-in-machine-learning/",
           "description": "Overview of optimization algorithms used in machine learning",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "概览机器学习中常用的优化算法与优化策略。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Data Preprocessing & Feature Engineering",
@@ -205,7 +249,9 @@
           "url": "https://www.geeksforgeeks.org/what-is-feature-engineering/",
           "description": "Guide to feature engineering and data preprocessing techniques",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "介绍数据预处理、特征构造与特征工程的常用方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Model Evaluation & Metrics",
@@ -213,7 +259,9 @@
           "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
           "description": "Scikit-learn documentation on model evaluation metrics",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Scikit-learn 官方模型评估文档，介绍评价指标及其使用场景。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Regularization Techniques",
@@ -221,7 +269,9 @@
           "url": "https://www.geeksforgeeks.org/regularization-in-machine-learning/",
           "description": "Overview of regularization methods used to prevent overfitting",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "介绍用于缓解过拟合的正则化方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Loss Functions",
@@ -229,7 +279,9 @@
           "url": "https://www.datacamp.com/tutorial/loss-function-in-machine-learning",
           "description": "DataCamp tutorial on common loss functions in machine learning",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "机器学习常见损失函数及其用途的教程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Activation Functions",
@@ -237,7 +289,9 @@
           "url": "https://ml-cheatsheet.readthedocs.io/en/latest/activation_functions.html",
           "description": "Cheat sheet covering neural network activation functions",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "神经网络常见激活函数速查资料。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Hyperparameter Tuning",
@@ -245,7 +299,9 @@
           "url": "https://www.geeksforgeeks.org/hyperparameter-tuning/",
           "description": "Guide to hyperparameter tuning strategies",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "介绍模型超参数调整的常用策略。",
+          "descriptionTranslationStatus": "已翻译"
         }
       ]
     },
@@ -270,7 +326,9 @@
           "url": "https://cs50.harvard.edu/python/2022/",
           "description": "Harvard's CS50 introduction to Python programming",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "哈佛 CS50 Python 入门课程，学习 Python 编程基础。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Advanced Python – Harvard AI with Python",
@@ -278,7 +336,9 @@
           "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
           "description": "Harvard's CS50 course on AI with Python",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "哈佛 CS50 人工智能与 Python 课程，结合编程学习 AI 基础方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "NumPy Quickstart",
@@ -286,7 +346,9 @@
           "url": "https://numpy.org/devdocs/user/quickstart.html",
           "description": "Official NumPy quickstart tutorial",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "NumPy 官方快速入门，学习数组创建、索引与基本运算。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Pandas Tutorial",
@@ -294,7 +356,9 @@
           "url": "https://www.w3schools.com/python/pandas/default.asp",
           "description": "W3Schools tutorial on the Pandas library",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "通过示例学习 Pandas 数据处理库的基本用法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Pandas Getting Started Tutorials",
@@ -302,7 +366,9 @@
           "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
           "description": "Official pandas intro tutorials: reading and writing tabular data, selecting subsets, plotting, derived columns, summary statistics, reshaping, joining tables, time series and text data",
           "badge": "NEW",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Pandas 官方教程：读写表格数据、数据筛选、绘图、统计汇总、重塑与合并、时间序列和文本数据。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Matplotlib Tutorials",
@@ -310,7 +376,9 @@
           "url": "https://matplotlib.org/stable/tutorials/index.html",
           "description": "Official Matplotlib tutorials for data visualization",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Matplotlib 官方教程，学习 Python 数据可视化。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Scikit-learn Tutorial",
@@ -318,7 +386,9 @@
           "url": "https://scikit-learn.org/1.4/tutorial/index.html",
           "description": "Official scikit-learn getting-started tutorial",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Scikit-learn 官方入门教程，学习机器学习建模的基本流程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Linear Algebra – MIT",
@@ -326,7 +396,9 @@
           "url": "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/",
           "description": "MIT's full linear algebra course, free and self-paced",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "MIT 线性代数课程，系统学习向量、矩阵、线性变换与特征值等内容。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Probability & Statistics – Stanford",
@@ -334,7 +406,9 @@
           "url": "https://web.stanford.edu/class/stats116/syllabus.html",
           "description": "Stanford course syllabus for probability and statistics",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "斯坦福大学概率与统计课程大纲及相关学习内容。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Multivariable Calculus – Khan Academy",
@@ -342,7 +416,9 @@
           "url": "https://www.khanacademy.org/math/multivariable-calculus",
           "description": "Khan Academy's free multivariable calculus course",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "可汗学院多元微积分课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Google ML Crash Course",
@@ -350,7 +426,9 @@
           "url": "https://developers.google.com/machine-learning/crash-course",
           "description": "Google's free crash course covering core ML concepts",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Google 免费机器学习速成课程，覆盖核心概念与实践练习。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Machine Learning by Andrew Ng",
@@ -358,7 +436,9 @@
           "url": "https://www.coursera.org/learn/machine-learning",
           "description": "Andrew Ng's foundational machine learning course on Coursera",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "吴恩达机器学习基础课程，系统讲解经典机器学习方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "The Hundred-Page ML Book",
@@ -366,7 +446,9 @@
           "url": "http://ema.cri-info.cm/wp-content/uploads/2019/07/2019BurkovTheHundred-pageMachineLearning.pdf",
           "description": "Concise book covering the essentials of machine learning",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "以精炼篇幅梳理机器学习核心知识的入门书籍。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Practical Deep Learning for Coders – fast.ai",
@@ -374,7 +456,9 @@
           "url": "https://course.fast.ai/",
           "description": "fast.ai's hands-on deep learning course for coders",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "面向程序员的实战深度学习课程，强调动手训练与应用。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Structured ML Projects – Coursera",
@@ -382,7 +466,9 @@
           "url": "https://www.coursera.org/learn/machine-learning-projects",
           "description": "Andrew Ng's course on structuring machine learning projects",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "吴恩达关于如何组织和推进机器学习项目的课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Build GPT from Scratch – Karpathy",
@@ -390,7 +476,9 @@
           "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
           "description": "Andrej Karpathy's video walkthrough building a GPT model from scratch",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Andrej Karpathy 演示如何从零开始实现一个 GPT 模型。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "AI Engineer Portfolio Projects – GitHub",
@@ -398,7 +486,9 @@
           "url": "https://github.com/landedjobs/ai-engineer-portfolio-projects",
           "description": "86 AI engineering project ideas with step-by-step build guides for RAG, agents, MCP, evals and fine-tuning",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "包含 86 个 AI 工程项目构想及分步指南，涉及 RAG、智能体、MCP、评测和微调。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "NLP Course – Hugging Face",
@@ -406,7 +496,9 @@
           "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
           "description": "Hugging Face's free course on NLP with transformers",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Hugging Face 免费自然语言处理课程，重点介绍 Transformer 及其应用。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Deep RL Course – Hugging Face",
@@ -414,7 +506,9 @@
           "url": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
           "description": "Hugging Face's free course on deep reinforcement learning",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Hugging Face 免费深度强化学习课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Computer Vision – Kaggle",
@@ -422,7 +516,9 @@
           "url": "https://www.kaggle.com/learn/computer-vision",
           "description": "Kaggle's hands-on computer vision mini-course",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "Kaggle 提供的计算机视觉实战迷你课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Deep Learning – CS231n Stanford",
@@ -430,7 +526,9 @@
           "url": "https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PLSVEhWrZWDHQTBmWZufjxpw3s8sveJtnJ",
           "description": "Stanford's CS231n course on CNNs for visual recognition",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "斯坦福 CS231n 课程，重点讲解用于视觉识别的卷积神经网络。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Computer Vision, LLM, VLM Courses – PixelBank",
@@ -438,7 +536,9 @@
           "url": "https://pixelbank.dev",
           "description": "PixelBank's course collection on CV, LLMs, and VLMs",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "汇集计算机视觉、大语言模型和视觉语言模型相关课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Intro to MLOps",
@@ -446,7 +546,9 @@
           "url": "https://ml-ops.org/",
           "description": "Introduction to MLOps principles and practices",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "MLOps 原则、流程与工程实践入门。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Three Levels of ML Software",
@@ -454,7 +556,9 @@
           "url": "https://ml-ops.org/content/three-levels-of-ml-software",
           "description": "ml-ops.org's breakdown of the three levels of ML software maturity",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "介绍机器学习软件工程成熟度的三个层级。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Full Stack Deep Learning",
@@ -462,7 +566,9 @@
           "url": "https://fullstackdeeplearning.com/course/2022/",
           "description": "Course on building and deploying production ML systems",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "学习如何构建、部署和维护生产级机器学习系统。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "ArXiv",
@@ -470,7 +576,9 @@
           "url": "https://arxiv.org/",
           "description": "Preprint server for ML and AI research",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "人工智能与机器学习等领域研究论文预印本发布平台。",
+          "descriptionTranslationStatus": "已翻译"
         }
       ]
     },
@@ -492,7 +600,9 @@
           "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
           "description": "Andrej Karpathy's walkthrough of his personal LLM workflow",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Andrej Karpathy 分享个人使用大语言模型的工作流程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Andrej Karpathy – Intro to Large Language Models (1hr)",
@@ -500,7 +610,9 @@
           "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
           "description": "Andrej Karpathy's hour-long introduction to large language models",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "约一小时的大语言模型入门讲解。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Andrej Karpathy – Deep Dive into LLMs like ChatGPT (3.5hr)",
@@ -508,7 +620,9 @@
           "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
           "description": "General-audience deep dive into the full LLM training stack, how to think about a model's 'psychology', and how to get the best out of LLMs in practice; the follow-up to his Intro to LLMs talk",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "深入介绍 ChatGPT 类大语言模型的完整训练技术栈、模型行为及实际使用方法。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Large Language Models Explained Briefly – 3Blue1Brown",
@@ -516,7 +630,9 @@
           "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
           "description": "8-minute animated intro to how LLMs and chatbots work, covering next-word prediction, pretraining and transformers; part of the Neural Networks series",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "约八分钟动画入门，讲解下一个词预测、预训练与 Transformer。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "The Illustrated Transformer – Jay Alammar",
@@ -524,7 +640,9 @@
           "url": "http://jalammar.github.io/illustrated-transformer/",
           "description": "Definitive visual guide to the Transformer architecture",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "以图解方式深入介绍 Transformer 架构。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "3D Visualization of LLMs – Brendan Bycroft",
@@ -532,7 +650,9 @@
           "url": "http://bbycroft.net/llm",
           "description": "Step-by-step 3D walkthrough of transformer execution",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "通过三维可视化逐步展示 Transformer 的执行过程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Beginner: Introduction to Generative AI",
@@ -540,7 +660,9 @@
           "url": "https://www.cloudskillsboost.google/paths/118",
           "description": "Google Cloud Skills Boost path introducing generative AI fundamentals",
           "badge": "Beginner",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Google Cloud Skills Boost 生成式 AI 基础学习路径。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Intermediate: Gemini for Google Cloud",
@@ -548,7 +670,9 @@
           "url": "https://www.cloudskillsboost.google/paths/236",
           "description": "Learning path on using Gemini within Google Cloud",
           "badge": "Intermediate",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "学习在 Google Cloud 环境中使用 Gemini 的进阶路径。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Advanced: Generative AI for Developers",
@@ -556,7 +680,9 @@
           "url": "https://www.cloudskillsboost.google/paths/183",
           "description": "Advanced Google Cloud path on building with generative AI",
           "badge": "Advanced",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "面向开发者的 Google Cloud 生成式 AI 进阶学习路径。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "GenAI for Executives & Business Leaders: An Introduction",
@@ -666,7 +792,9 @@
           "url": "https://www.promptingguide.ai/",
           "description": "Comprehensive guide to prompt engineering techniques",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "系统整理提示词工程技术与常见实践方法的指南。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Prompt Engineering – OpenAI API",
@@ -674,7 +802,9 @@
           "url": "https://platform.openai.com/docs/guides/prompt-engineering",
           "description": "OpenAI's official guide to prompt engineering techniques",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "OpenAI 官方 API 提示词工程技术指南。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Prompt Engineering – OpenAI Developer Docs",
@@ -682,7 +812,9 @@
           "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
           "description": "Official OpenAI developer documentation on prompt engineering best practices",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "OpenAI 开发者文档中的提示词设计与优化建议。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Prompt Engineering Best Practices for ChatGPT – OpenAI Help Center",
@@ -690,7 +822,9 @@
           "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
           "description": "OpenAI's short beginner guide to prompting in ChatGPT: be clear and specific, give context, refine prompts iteratively, and steer tone, with links to deeper guides",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "ChatGPT 提示词实践入门：明确具体地提出要求、提供背景、迭代修改并控制回答风格。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Prompt Engineering Overview – Anthropic",
@@ -698,7 +832,9 @@
           "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
           "description": "Official Anthropic guide to prompt engineering for Claude",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Anthropic 官方 Claude 提示词工程指南。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Claude Code Prompt Library",
@@ -706,7 +842,9 @@
           "url": "https://code.claude.com/docs/en/prompt-library",
           "description": "Copy-paste prompt examples for Claude Code, tagged by task and role",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "按任务和角色分类的 Claude Code 提示词示例，可参考或复制使用。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "ChatGPT Prompt Engineering for Developers – DeepLearning.AI",
@@ -714,7 +852,9 @@
           "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
           "description": "DeepLearning.AI short course on prompt engineering with ChatGPT",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "面向开发者的 ChatGPT 提示词工程短课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Google Prompting Essentials",
@@ -722,7 +862,9 @@
           "url": "https://grow.google/prompting-essentials/",
           "description": "Google's free course on prompting essentials",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Google 提供的提示词基础免费课程。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Tips to Write Prompts for Gemini – Google Workspace",
@@ -730,7 +872,9 @@
           "url": "https://support.google.com/a/users/answer/14200040?hl=en",
           "description": "Google's short guide to prompting Gemini in Workspace: use natural language, be clear and concise, give context, use specific keywords and split complex tasks, with before-and-after examples",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Google Workspace 中 Gemini 提示词编写指南，介绍自然语言表达、背景信息、关键词与复杂任务拆分。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Prompts for Gemini in Docs, Sheets, Slides, Vids & Forms – Google",
@@ -738,7 +882,9 @@
           "url": "https://support.google.com/docs/answer/15013615?hl=en",
           "description": "Google's guide to workplace prompting in Workspace apps: the four parts of a good prompt (role, task, context and format) with sample prompts for each app",
           "badge": "NEW",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Google Workspace 应用提示词指南，介绍角色、任务、背景和输出格式四个组成部分，并提供示例。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
@@ -746,7 +892,9 @@
           "url": "https://arxiv.org/abs/2406.06608",
           "description": "Comprehensive survey of 58 LLM prompting techniques with a unified taxonomy and vocabulary",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "系统综述 58 种大语言模型提示技术，并建立统一分类体系与术语。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Anthropic Prompt Engineering Interactive Tutorial",
@@ -754,7 +902,9 @@
           "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
           "description": "Hands-on Jupyter notebook tutorial covering prompt engineering techniques for Claude",
           "badge": "",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "基于 Jupyter Notebook 的动手教程，练习 Claude 提示词工程技术。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "OpenAI Tokenizer",
@@ -762,7 +912,9 @@
           "url": "https://platform.openai.com/tokenizer",
           "description": "Interactive tool to visualize how text is tokenized and count tokens for OpenAI models",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "交互式工具，用于查看文本如何切分为 Token，并统计 OpenAI 模型的 Token 数量。",
+          "descriptionTranslationStatus": "已翻译"
         }
       ]
     },
@@ -1607,7 +1759,9 @@
           "url": "https://fullstackdeeplearning.com/course/2022/",
           "description": "Course on building and deploying production ML systems",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "学习如何构建、部署和维护生产级机器学习系统。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Systems & Networking for AI Engineers – PixelBank",
@@ -1691,7 +1845,9 @@
           "url": "https://www.cloudskillsboost.google/paths/118",
           "description": "Google Cloud Skills Boost path introducing generative AI fundamentals",
           "badge": "Beginner",
-          "titleTranslationStatus": "保留原文标题"
+          "titleTranslationStatus": "保留原文标题",
+          "descriptionZh": "Google Cloud Skills Boost 生成式 AI 基础学习路径。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "Intermediate: Generative AI Labs with Gemini",
@@ -2220,7 +2376,9 @@
           "url": "https://course.fast.ai/",
           "description": "fast.ai's hands-on deep learning course for coders",
           "badge": "",
-          "titleTranslationStatus": "已翻译"
+          "titleTranslationStatus": "已翻译",
+          "descriptionZh": "面向程序员的实战深度学习课程，强调动手训练与应用。",
+          "descriptionTranslationStatus": "已翻译"
         },
         {
           "title": "CV, LLM, VLM Courses – PixelBank",
@@ -3048,5 +3206,10 @@
         }
       ]
     }
-  ]
+  ],
+  "translationProgress": {
+    "resourceDescriptionsTranslated": 79,
+    "resourceDescriptionsTotal": 339,
+    "notes": "本阶段完成部分基础、路线、生成式 AI 与提示词资源简介翻译；其余简介保留原文，后续逐批翻译。"
+  }
 }

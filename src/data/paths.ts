@@ -54,27 +54,27 @@ export const paths: LearningPath[] = [
       {
         url: "https://www.youtube.com/watch?v=LPZh9BOjkQs",
         focus:
-          "Start here for the big picture. Afterwards, explain in two sentences what a model predicts and where its knowledge comes from.",
+          "先从整体概览开始。看完后，用两句话说明模型预测什么，以及它的知识来自哪里。",
       },
       {
         url: "https://www.youtube.com/watch?v=zjkBMFhNj_g",
         focus:
-          "Watch the first half closely: pretraining versus fine-tuning, and why a model can sound confident while being wrong.",
+          "重点观看前半部分：理解预训练与微调的区别，以及为什么模型可能在出错时仍显得很自信。",
       },
       {
         url: "https://poloclub.github.io/transformer-explainer/",
         focus:
-          "Type your own sentence and watch the next-token probabilities change. Try changing the temperature.",
+          "输入你自己的句子，观察下一个 Token 的概率如何变化，并尝试调整 temperature（温度）参数。",
       },
       {
         url: "http://jalammar.github.io/illustrated-transformer/",
         focus:
-          "Read the self-attention section slowly. You don't need every detail; aim to describe what attention lets a word 'look at'.",
+          "慢慢阅读自注意力部分。不必记住所有细节，重点理解注意力机制让一个词能够关注哪些其他词。",
       },
       {
         url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
         focus:
-          "Optional depth: chapters 5–7 cover transformers, attention and how facts get stored. Come back to chapters 1–4 if neural networks are new to you.",
+          "进阶选读：第 5–7 章介绍 Transformer、注意力机制以及事实如何存储。如果你还不熟悉神经网络，可以先回看第 1–4 章。",
       },
     ],
     project: {
@@ -103,27 +103,27 @@ export const paths: LearningPath[] = [
     steps: [
       {
         url: "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-        focus: "A quick baseline: be specific, give context, iterate. Note which of these you skip today.",
+        focus: "先掌握基本原则：描述具体、提供背景、持续迭代。记录一下自己平时遗漏了哪些步骤。",
       },
       {
         url: "https://support.google.com/a/users/answer/14200040?hl=en",
         focus:
-          "Study the before-and-after examples. Rewrite one of your own recent prompts the same way.",
+          "研究修改前后的示例，并用同样的方法重写你最近使用过的一条提示词。",
       },
       {
         url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
         focus:
-          "Focus on giving the model a role, using examples, and structuring long prompts with clear sections.",
+          "重点学习如何设定模型角色、提供示例，以及用清晰的小节组织较长的提示词。",
       },
       {
         url: "https://github.com/anthropics/prompt-eng-interactive-tutorial",
         focus:
-          "Do at least the first four chapters hands-on. The exercises make the difference between knowing a tip and using it.",
+          "至少动手完成前四章。练习能帮助你把提示技巧从“知道”真正变成“会用”。",
       },
       {
         url: "https://www.promptingguide.ai/",
         focus:
-          "Use as a reference, not a read-through: look up few-shot and chain-of-thought prompting when you need them.",
+          "把它当作参考手册，而不是从头通读；需要时再查阅 Few-shot 和 Chain-of-Thought 提示方法。",
       },
     ],
     project: {
@@ -153,21 +153,21 @@ export const paths: LearningPath[] = [
       {
         url: "https://academy.claude.com/courses/ai-fluency-framework-foundations",
         focus:
-          "Learn the 4D framework first. Delegation and Discernment are the two you'll use most when deciding what to trust.",
+          "先学习 4D 框架。在判断 AI 输出是否可信时，Delegation（委派）和 Discernment（辨别）尤其常用。",
       },
       {
         url: "https://www.youtube.com/watch?v=EWvNQjAaOHw",
         focus:
-          "Notice how Karpathy picks a tool or mode for each task. Write down two habits you want to copy.",
+          "观察 Karpathy 如何根据任务选择工具或模式，并记下两项你想借鉴的习惯。",
       },
       {
         url: "https://academy.claude.com/courses/claude-101",
-        focus: "Focus on projects, artifacts and connected tools if you've only used plain chat so far.",
+        focus: "如果你此前只使用普通聊天，重点了解项目、文件产物和连接工具等功能。",
       },
       {
         url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
         focus:
-          "Compare with Claude 101: list the features both assistants share and the ones only one offers.",
+          "与 Claude 101 对照学习，列出两款助手共有的功能，以及各自独有的功能。",
       },
     ],
     project: {
@@ -197,32 +197,32 @@ export const paths: LearningPath[] = [
       {
         url: "https://hapgood.us/2019/06/19/sift-the-four-moves/",
         focus:
-          "Learn the four moves first. You'll use them on every AI answer in this path, not just on web pages.",
+          "先掌握这四个步骤。在这条路线中，你会用它们核查各种 AI 回答，而不只是网页信息。",
       },
       {
         url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
         focus:
-          "Read the search and deep research sections. Note when each one is worth the extra time, and what it cites.",
+          "阅读搜索和深度研究部分，记录两种模式分别适合什么场景，以及它们引用了哪些来源。",
       },
       {
         url: "https://support.google.com/gemininotebook/answer/16179559?hl=en",
         focus:
-          "Optional: when you already have the documents, ask questions of them in a notebook instead of the open web. Click a few citations to check each quote says what the answer claims.",
+          "选读：如果你已经有相关文档，可以在 Notebook 中直接向文档提问，而不是搜索整个互联网。点击几处引用，核实原文是否真的支持回答中的说法。",
       },
       {
         url: "https://www.youtube.com/watch?v=EWvNQjAaOHw",
         focus:
-          "Watch how Karpathy uses search and deep research, and how he double-checks what comes back.",
+          "观察 Karpathy 如何使用搜索与深度研究，以及他如何复核检索结果。",
       },
       {
         url: "https://academy.claude.com/courses/ai-fluency-framework-foundations",
         focus:
-          "Revisit the Discernment lessons: judging an AI's output, its process and its behaviour, not just whether it sounds right.",
+          "重新学习辨别能力：不仅判断 AI 的回答听起来是否合理，还要检查它的过程和行为。",
       },
       {
         url: "https://asta.allen.ai",
         focus:
-          "If your question is academic, try a research assistant built on scientific papers and compare it with a general chatbot.",
+          "如果你的问题属于学术研究，尝试使用基于科学论文的研究助手，并与通用聊天机器人进行比较。",
       },
     ],
     project: {
@@ -252,20 +252,20 @@ export const paths: LearningPath[] = [
       {
         url: "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
         focus:
-          "Work through reading data, selecting subsets, summary statistics and combining tables. Type the code; don't just read it.",
+          "练习读取数据、筛选子集、计算描述性统计量和合并表格。请亲自输入代码，不要只阅读。",
       },
       {
         url: "https://numpy.org/devdocs/user/quickstart.html",
-        focus: "Skim arrays and basic operations. That's enough to understand what pandas does underneath.",
+        focus: "快速了解数组和基本运算即可，这足以帮助你理解 Pandas 底层的工作方式。",
       },
       {
         url: "https://matplotlib.org/stable/tutorials/index.html",
-        focus: "Make one bar chart and one line chart from your own data, with labelled axes.",
+        focus: "使用自己的数据绘制一张柱状图和一张折线图，并为坐标轴添加标签。",
       },
       {
         url: "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
         focus:
-          "Pay attention to reviewing the generated Python code. That's how you check an AI analysis instead of trusting it.",
+          "重点检查 AI 生成的 Python 代码。这样才能验证 AI 的分析，而不是盲目相信结果。",
       },
     ],
     project: {
@@ -294,37 +294,37 @@ export const paths: LearningPath[] = [
     steps: [
       {
         url: "https://docs.n8n.io/build-your-first-workflow",
-        focus: "Build the tutorial workflow end to end. Run it, then change one node and run it again.",
+        focus: "从头到尾搭建教程中的工作流。先运行一次，再修改一个节点并重新运行。",
       },
       {
         url: "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure",
         focus:
-          "Understand items: most confusing n8n behaviour comes from a node running once per item. Inspect the input and output of each node.",
+          "理解 n8n 中的 Item（数据项）：许多令人困惑的行为都源于节点会针对每个数据项分别运行。检查每个节点的输入和输出。",
       },
       {
         url: "https://docs.n8n.io/build/work-with-data/expressions-versus-data-nodes",
-        focus: "Try the same transformation with an expression and with a data node, and note which is easier to read later.",
+        focus: "尝试分别使用表达式和数据节点完成同一项转换，并比较哪种方式更易于后续维护。",
       },
       {
         url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest",
-        focus: "Call one public API that has no built-in n8n node. This is how you connect to almost anything.",
+        focus: "调用一个没有内置 n8n 节点的公共 API，学习如何连接几乎任何外部服务。",
       },
       {
         url: "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
-        focus: "Set up an error workflow that notifies you, then break a node on purpose to check it fires.",
+        focus: "设置一个出错时通知你的错误处理工作流，然后故意让某个节点失败，检查通知是否触发。",
       },
       {
         url: "https://blog.n8n.io/throttling-vs-rate-limiting/",
-        focus: "Add retries with backoff to your HTTP Request node so a temporary rate limit doesn't fail the run.",
+        focus: "为 HTTP Request 节点添加带退避策略的重试机制，避免临时限流导致整个工作流失败。",
       },
       {
         url: "https://blog.n8n.io/api-versioning-strategies/",
-        focus: "Check which API version your workflow depends on and where the provider announces deprecations.",
+        focus: "检查工作流依赖的 API 版本，并确认服务提供方在哪里发布弃用通知。",
       },
       {
         url: "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
         focus:
-          "If you add an AI step, require approval before it does anything you can't undo, like sending a message.",
+          "如果加入 AI 步骤，在它执行发送消息等不可撤销操作前，务必要求人工批准。",
       },
     ],
     project: {
@@ -354,21 +354,21 @@ export const paths: LearningPath[] = [
     steps: [
       {
         url: "https://www.canirun.ai/",
-        focus: "Check which model sizes your machine can run before downloading anything large.",
+        focus: "下载大型模型前，先确认自己的电脑能够运行多大规模的模型。",
       },
       {
         url: "https://docs.ollama.com/quickstart",
         focus:
-          "Install Ollama, run a small model in the terminal, then send it one request through the local API.",
+          "安装 Ollama，在终端运行一个小模型，然后通过本地 API 向它发送请求。",
       },
       {
         url: "https://docs.ollama.com/capabilities/tool-calling",
         focus:
-          "Run the single-tool example, then the multi-turn agent loop. Notice the model only asks for a tool; your code runs it.",
+          "先运行单工具示例，再运行多轮智能体循环。注意：模型只是提出工具调用请求，真正执行工具的是你的代码。",
       },
       {
         url: "https://github.com/openai/whisper",
-        focus: "Optional: transcribe a short audio clip locally to see a non-chat model in action.",
+        focus: "选读：尝试在本地转写一段短音频，了解非聊天类模型的工作方式。",
       },
     ],
     project: {
@@ -398,33 +398,33 @@ export const paths: LearningPath[] = [
       {
         url: "https://huggingface.co/learn/agents-course/en/unit0/introduction",
         focus:
-          "Do Unit 1 for the fundamentals: the thought, action and observation loop, and how tools are described to a model.",
+          "完成第 1 单元，掌握思考、行动、观察循环，以及如何向模型描述工具。",
       },
       {
         url: "https://github.com/microsoft/ai-agents-for-beginners",
         focus:
-          "Read the lessons on tool use, planning and trustworthy agents. Skim the rest and come back when you need it.",
+          "阅读工具使用、规划和可信智能体相关课程，其余内容先浏览，需要时再回来深入学习。",
       },
       {
         url: "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent",
-        focus: "If you'd rather not write code, build your agent here: one chat model and one or two tools.",
+        focus: "如果暂时不想写代码，可以在这里构建智能体：使用一个聊天模型和一两个工具。",
       },
       {
         url: "https://blog.n8n.io/how-to-debug-failures-or-missteps-in-ai-agent-behavior/",
-        focus: "When your agent misbehaves, work through the three levels in order before changing models.",
+        focus: "当智能体表现异常时，先按顺序检查这三个层级，再考虑更换模型。",
       },
       {
         url: "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
-        focus: "Write five test inputs for your agent now, including two awkward edge cases.",
+        focus: "现在为智能体编写五个测试输入，其中包括两个容易出问题的边界案例。",
       },
       {
         url: "https://blog.n8n.io/throttling-vs-rate-limiting/",
-        focus: "Add retries with backoff so a 429 error from the model API doesn't break a run.",
+        focus: "添加带退避策略的重试机制，避免模型 API 返回 429 错误时导致任务中断。",
       },
       {
         url: "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
         focus:
-          "Read prompt injection and excessive agency. Ask what your agent could do if a tool returned malicious text.",
+          "学习提示词注入和过度自主性风险，并思考：如果工具返回恶意文本，智能体可能会做出什么行为？",
       },
     ],
     project: {
@@ -454,22 +454,22 @@ export const paths: LearningPath[] = [
     steps: [
       {
         url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
-        focus: "Work through the whole module and publish your page by the end. A live link is the goal.",
+        focus: "完成整个模块，并在最后发布自己的网页。最终目标是获得一个可以公开访问的链接。",
       },
       {
         url: "https://github.com/microsoft/Web-Dev-For-Beginners",
         focus:
-          "Do the getting-started and JavaScript basics lessons, then one project, such as the typing game. Skip the rest for now.",
+          "先完成入门和 JavaScript 基础课程，再做一个项目，例如打字游戏。其余内容暂时跳过。",
       },
       {
         url: "https://www.theodinproject.com/paths/foundations/courses/foundations",
         focus:
-          "Use it for more depth and practice when a topic doesn't stick. Foundations is long, so don't try to finish it within this path.",
+          "当某个知识点掌握不牢时，再用它深入学习和练习。Foundations 内容较长，不必在这条路线中全部完成。",
       },
       {
         url: "https://code.claude.com/docs/en/best-practices",
         focus:
-          "Once you can read your own code, try having a coding agent add a feature. Review every change before keeping it.",
+          "能够读懂自己的代码后，尝试让编程智能体添加一个功能。保留修改前，逐项审查所有变更。",
       },
     ],
     project: {
@@ -499,20 +499,20 @@ export const paths: LearningPath[] = [
       {
         url: "https://www.youtube.com/watch?v=3TwbE7gv6qo",
         focus:
-          "Follow along in a real project. Set up a CLAUDE.md and try plan mode before letting the agent edit code.",
+          "在真实项目中跟着练习。先配置 CLAUDE.md，并在允许智能体修改代码前尝试计划模式。",
       },
       {
         url: "https://code.claude.com/docs/en/prompt-library",
-        focus: "Pick three prompts that match work you do and try them on your own codebase.",
+        focus: "选择三个与你实际工作相关的提示词，并在自己的代码库中试用。",
       },
       {
         url: "https://agentskills.io/home",
-        focus: "Learn how skills package instructions and scripts so an agent can reuse them across projects.",
+        focus: "学习 Skills 如何封装指令和脚本，让智能体能够在不同项目中重复使用。",
       },
       {
         url: "https://github.com/CloudAI-X/threejs-skills",
         focus:
-          "A worked example of a skill that fixes outdated knowledge. Read one SKILL.md to see how it's structured.",
+          "通过一个修正过时知识的 Skill 实例，阅读其中的 SKILL.md，了解技能文件的组织结构。",
       },
     ],
     project: {

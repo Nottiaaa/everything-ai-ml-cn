@@ -70,9 +70,9 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
     }
   };
 
-  const 已完成Flags = steps.map((s) => progress.steps.includes(s.url));
-  const 已完成 = 已完成Flags.filter(Boolean).length;
-  const pct = steps.length ? Math.round((已完成 / steps.length) * 100) : 0;
+  const doneFlags = steps.map((s) => progress.steps.includes(s.url));
+  const done = doneFlags.filter(Boolean).length;
+  const pct = steps.length ? Math.round((done / steps.length) * 100) : 0;
 
   return (
     <>
@@ -83,7 +83,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
             学习路线
           </h2>
           <span className="text-xs tabular-nums" style={{ color: "var(--text-muted)" }}>
-            {已完成} of {steps.length} 已完成
+            {done} / {steps.length} 步已完成
           </span>
         </div>
         <div
@@ -92,16 +92,16 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
           aria-valuenow={pct}
           aria-valuemin={0}
           aria-valuemax={100}
-          aria-label={`学习路线进度： ${已完成} of ${steps.length} steps 已完成`}
+          aria-label={`学习路线进度：${done} / ${steps.length} 步已完成`}
         >
-          <RouteLine color={path.color} 已完成={已完成Flags} />
+          <RouteLine color={path.color} done={doneFlags} />
         </div>
 
         <ol>
           {steps.map((step, i) => {
-            const checked = 已完成Flags[i];
+            const checked = doneFlags[i];
             const isLast = i === steps.length - 1;
-            const segmentDone = checked && (已完成Flags[i + 1] ?? false);
+            const segmentDone = checked && (doneFlags[i + 1] ?? false);
             return (
               <li key={step.url} className="relative flex gap-4 pb-6">
                 {/* The line down to the next stop */}
@@ -123,7 +123,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
                   type="button"
                   onClick={() => toggleStep(step.url)}
                   aria-pressed={checked}
-                  aria-label={`标记第 ${i + 1} 为${checked ? "not 已完成" : "已完成"}`}
+                  aria-label={`将第 ${i + 1} 步标记为${checked ? "未完成" : "已完成"}`}
                   className="relative w-11 h-11 shrink-0 flex items-center justify-center rounded-full"
                 >
                   <span
@@ -180,7 +180,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
             {path.project.brief}
           </p>
           <div className="text-xs font-semibold mb-1" style={{ color: "var(--text-muted)" }}>
-            You&apos;re 已完成 when
+            You&apos;re done when
           </div>
           <ul>
             {path.project.checks.map((check, i) => {

@@ -460,7 +460,7 @@ export const sections: Section[] = [
     title: "量子计算与后量子密码学",
     resources: [
       { title: "后量子密码学导论（edX / 马里兰大学巴尔的摩分校）", url: "https://www.edx.org/learn/computer-science/university-system-of-maryland-introduction-to-post-quantum-cryptography", description: "马里兰大学在 edX 开设的后量子密码学课程，介绍能够抵御量子计算攻击的密码技术。" },
-      { title: "量子安全密码学实践入门（IBM Quantum）", url: "https://learning.quantum.ibm.com/course/practical-introduction-to-quantum-safe-cryptography/quantum-safe-cryptography", description: "IBM Quantum's course on quantum-safe cryptography" },
+      { title: "量子安全密码学实践入门（IBM Quantum）", url: "https://learning.quantum.ibm.com/course/practical-introduction-to-quantum-safe-cryptography/quantum-safe-cryptography", description: "IBM Quantum 提供的量子安全密码学课程，介绍后量子密码技术及其实际应用。" },
     ],
   },
   {
@@ -514,19 +514,19 @@ export const sections: Section[] = [
       { title: "David Silver 强化学习课程", url: "https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ", description: "David Silver 的经典强化学习系列讲座，系统介绍强化学习理论与算法。" },
       { title: "深度学习与自然语言处理（斯坦福大学 CS224n）", url: "https://www.youtube.com/watch?v=rmVRLeJRkl4&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4", description: "斯坦福大学 CS224n 课程，介绍深度学习在自然语言处理中的方法与应用。" },
       { title: "面向程序员的实战深度学习（fast.ai）", url: "https://course.fast.ai/", description: "fast.ai 面向程序员开设的实战深度学习课程，通过编程项目掌握深度学习。" },
-      { title: "CV, LLM, VLM Courses – PixelBank", url: "https://pixelbank.dev", description: "PixelBank 的课程合集，涵盖计算机视觉（CV）、大语言模型（LLM）和视觉语言模型（VLM）。" },
-      { title: "Generative AI for Beginners – Microsoft", url: "https://github.com/microsoft/generative-ai-for-beginners", description: "微软提供的免费 MIT 许可课程，共 21 课，讲解生成式 AI 应用开发，涵盖提示词设计、聊天与搜索应用、函数调用、RAG 与向量数据库、AI 智能体、微调和安全。", badge: "NEW" },
-      { title: "Data Science for Beginners – Microsoft", url: "https://github.com/microsoft/Data-Science-For-Beginners", description: "微软提供的免费 MIT 许可课程，为期 10 周、共 20 课，涵盖数据伦理、统计学、关系型与 NoSQL 数据、Python、数据准备、可视化和数据科学生命周期。", badge: "NEW" },
+      { title: "计算机视觉、大语言模型与视觉语言模型课程（PixelBank）", url: "https://pixelbank.dev", description: "PixelBank 的课程合集，涵盖计算机视觉（CV）、大语言模型（LLM）和视觉语言模型（VLM）。" },
+      { title: "生成式 AI 入门（Microsoft）", url: "https://github.com/microsoft/generative-ai-for-beginners", description: "微软提供的免费 MIT 许可课程，共 21 课，讲解生成式 AI 应用开发，涵盖提示词设计、聊天与搜索应用、函数调用、RAG 与向量数据库、AI 智能体、微调和安全。", badge: "NEW" },
+      { title: "数据科学入门（Microsoft）", url: "https://github.com/microsoft/Data-Science-For-Beginners", description: "微软提供的免费 MIT 许可课程，为期 10 周、共 20 课，涵盖数据伦理、统计学、关系型与 NoSQL 数据、Python、数据准备、可视化和数据科学生命周期。", badge: "NEW" },
     ],
   },
   {
     id: "certifications",
     title: "专业认证",
     resources: [
-      { title: "AWS Certified Machine Learning Engineer – Associate", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/", description: "AWS 专业认证，用于验证机器学习工程相关知识与实践能力。" },
-      { title: "AWS Certified AI Practitioner – Skill Builder", url: "https://skillbuilder.aws/", description: "AWS 基础级认证，考查人工智能与机器学习的基本知识。" },
-      { title: "Microsoft Certified: Azure AI Engineer Associate", url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/", description: "Microsoft 专业认证，验证在 Azure 平台上设计和构建 AI 解决方案的能力。" },
-      { title: "Stanford AI and Machine Learning Certificate", url: "https://online.stanford.edu/programs/artificial-intelligence-professional-program", description: "斯坦福大学提供的人工智能与机器学习专业证书项目。" },
+      { title: "AWS 认证机器学习工程师（助理级）", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/", description: "AWS 专业认证，用于验证机器学习工程相关知识与实践能力。" },
+      { title: "AWS AI 基础认证（Skill Builder）", url: "https://skillbuilder.aws/", description: "AWS 基础级认证，考查人工智能与机器学习的基本知识。" },
+      { title: "Microsoft 认证：Azure AI 工程师（助理级）", url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/", description: "Microsoft 专业认证，验证在 Azure 平台上设计和构建 AI 解决方案的能力。" },
+      { title: "斯坦福大学人工智能与机器学习证书", url: "https://online.stanford.edu/programs/artificial-intelligence-professional-program", description: "斯坦福大学提供的人工智能与机器学习专业证书项目。" },
     ],
   },
   {

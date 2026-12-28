@@ -20,14 +20,14 @@ export default function PathCardProgress({
     setDoneUrls(loadProgress(id).steps);
   }, [id]);
 
-  const 已完成 = stepUrls.map((u) => 已完成Urls.includes(u));
-  const count = 已完成.filter(Boolean).length;
+  const done = stepUrls.map((u) => doneUrls.includes(u));
+  const count = done.filter(Boolean).length;
 
   return (
     <div className="flex items-center gap-3">
-      <RouteLine color={color} 已完成={done} className="flex-1" />
+      <RouteLine color={color} done={done} className="flex-1" />
       <span className="text-xs shrink-0 tabular-nums" style={{ color: "var(--text-muted)" }}>
-        {count > 0 ? `${count} / ${stepUrls.length} 已完成` : `${stepUrls.length} 个步骤`}
+        {count > 0 ? `${count} / ${stepUrls.length} 步已完成` : `${stepUrls.length} 个步骤`}
       </span>
     </div>
   );

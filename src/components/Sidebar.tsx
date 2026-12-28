@@ -125,7 +125,7 @@ export default function Sidebar() {
             className="text-xs font-semibold uppercase tracking-wider"
             style={{ color: "var(--text-muted)" }}
           >
-            Sections
+            主题目录
           </span>
         </div>
         <NavList />
@@ -133,7 +133,7 @@ export default function Sidebar() {
           className="mt-auto pt-4 px-3 border-t text-xs"
           style={{ borderColor: "var(--border)", color: "var(--text-muted)" }}
         >
-          <p>{sections.length} sections · {sections.reduce((acc, s) => acc + (s.resources?.length ?? 0) + (s.subsections?.reduce((a, sub) => a + sub.resources.length, 0) ?? 0), 0)}+ resources</p>
+          <p>{sections.length} 个主题 · {sections.reduce((acc, s) => acc + (s.resources?.length ?? 0) + (s.subsections?.reduce((a, sub) => a + sub.resources.length, 0) ?? 0), 0)}+ 项资源</p>
           <a
             href="https://github.com/viveknaskar/everything-ai-ml/blob/main/CONTRIBUTING.md"
             target="_blank"

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { sections } from "@/data/项资源";
+import { sections } from "@/data/resources";
 
 export default function Sidebar() {
   const [active, setActive] = useState<string>("");

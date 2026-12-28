@@ -70,7 +70,7 @@ export const sections: Section[] = [
     title: "AI/ML 学习路线",
     subsections: [
       {
-        heading: "1. Learn Python and Core Libraries",
+        heading: "1. 学习 Python 与核心库",
         resources: [
           { title: "Python 入门（哈佛 CS50）", url: "https://cs50.harvard.edu/python/2022/", description: "哈佛 CS50 Python 入门课程，学习 Python 编程基础。" },
           { title: "Python 人工智能进阶（哈佛 CS50 AI）", url: "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python", description: "哈佛 CS50 人工智能与 Python 课程，结合编程学习 AI 基础方法。" },
@@ -82,7 +82,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "2. Build a Strong Math Foundation",
+        heading: "2. 打好数学基础",
         resources: [
           { title: "线性代数（MIT）", url: "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/", description: "MIT 线性代数课程，系统学习向量、矩阵、线性变换与特征值等内容。" },
           { title: "概率论与统计学（斯坦福大学）", url: "https://web.stanford.edu/class/stats116/syllabus.html", description: "斯坦福大学概率论与统计学课程大纲及学习内容。" },
@@ -90,7 +90,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "3. Learn ML Fundamentals",
+        heading: "3. 掌握机器学习基础",
         resources: [
           { title: "Google 机器学习速成课程", url: "https://developers.google.com/machine-learning/crash-course", description: "Google 免费机器学习速成课程，覆盖核心概念与实践练习。" },
           { title: "吴恩达机器学习课程", url: "https://www.coursera.org/learn/machine-learning", description: "吴恩达机器学习基础课程，系统讲解经典机器学习方法。" },
@@ -98,7 +98,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "4. Build Practical Experience",
+        heading: "4. 积累实践经验",
         resources: [
           { title: "面向程序员的实战深度学习（fast.ai）", url: "https://course.fast.ai/", description: "面向程序员的实战深度学习课程，强调动手训练与应用。" },
           { title: "结构化机器学习项目（Coursera）", url: "https://www.coursera.org/learn/machine-learning-projects", description: "吴恩达关于如何组织和推进机器学习项目的课程。" },
@@ -107,7 +107,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "5. Specialize",
+        heading: "5. 选择专业方向深入学习",
         resources: [
           { title: "自然语言处理课程（Hugging Face）", url: "https://huggingface.co/learn/nlp-course/chapter1/1", description: "Hugging Face 免费自然语言处理课程，重点介绍 Transformer 及其应用。" },
           { title: "深度强化学习课程（Hugging Face）", url: "https://huggingface.co/learn/deep-rl-course/unit0/introduction", description: "Hugging Face 免费深度强化学习课程。" },
@@ -117,7 +117,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "6. Learn MLOps",
+        heading: "6. 学习机器学习运维（MLOps）",
         resources: [
           { title: "MLOps 入门", url: "https://ml-ops.org/", description: "MLOps 原则、流程与工程实践入门。" },
           { title: "机器学习软件工程的三个层级", url: "https://ml-ops.org/content/three-levels-of-ml-software", description: "介绍机器学习软件工程成熟度的三个层级。" },
@@ -125,7 +125,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "7. Read Research Papers",
+        heading: "7. 阅读研究论文",
         resources: [
           { title: "ArXiv", url: "https://arxiv.org/", description: "人工智能与机器学习等领域研究论文预印本发布平台。" },
         ],
@@ -191,7 +191,7 @@ export const sections: Section[] = [
         ],
       },
       {
-        heading: "Model Context Protocol (MCP)",
+        heading: "模型上下文协议（MCP）",
         resources: [
           { title: "模型上下文协议（MCP）入门（Coursera / Scrimba）", url: "https://www.coursera.org/learn/intro-to-model-context-protocol-mcp", description: "Coursera 上由 Scrimba 提供的模型上下文协议（MCP）入门课程。", badge: "NEW" },
         ],
@@ -398,7 +398,7 @@ export const sections: Section[] = [
     title: "Google Cloud AI 与机器学习",
     subsections: [
       {
-        heading: "Learning Paths on Cloud Skills Boost",
+        heading: "Cloud Skills Boost 学习路线",
         resources: [
           { title: "Google Cloud 中的 Gemini", url: "https://www.cloudskillsboost.google/paths/236", description: "介绍如何在 Google Cloud 环境中使用 Gemini 的学习路线。" },
           { title: "入门：生成式 AI 简介", url: "https://www.cloudskillsboost.google/paths/118", description: "Google Cloud Skills Boost 提供的生成式 AI 基础学习路线。", badge: "Beginner" },
@@ -561,7 +561,7 @@ export const sections: Section[] = [
     ],
     subsections: [
       {
-        heading: "Research Discovery Tools",
+        heading: "科研文献检索工具",
         resources: [
           { title: "Ai2 Asta 科研智能体", url: "https://asta.allen.ai", description: "艾伦人工智能研究所推出的智能体式科研助手，可在超过 2 亿篇论文中检索文献并综合研究结果。" },
         ],

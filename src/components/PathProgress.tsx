@@ -170,7 +170,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
       {/* Project */}
       <section className="mb-12">
         <h2 className="text-lg font-semibold mb-3" style={{ color: "var(--text-primary)" }}>
-          Project
+          实践项目
         </h2>
         <div
           className="p-5 rounded-xl"

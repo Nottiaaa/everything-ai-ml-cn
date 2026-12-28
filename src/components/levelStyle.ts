@@ -2,7 +2,7 @@ import type { PathLevel } from "@/data/paths";
 
 // Same tokens as the Beginner/Intermediate/Advanced badges in ResourceSection.
 export function levelStyle(level: PathLevel) {
-  const tone = level === "Beginner" ? "ok" : level === "Intermediate" ? "warn" : "danger";
+  const tone = level === "入门" ? "ok" : level === "进阶" ? "warn" : "danger";
   return {
     background: `var(--badge-${tone}-bg)`,
     color: `var(--badge-${tone}-fg)`,

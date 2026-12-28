@@ -79,16 +79,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Write a one-page explainer, for a friend who has never used AI, on how a chatbot produces an answer and why it sometimes makes things up.",
+        "写一篇面向 AI 初学者朋友的一页说明，解释聊天机器人如何生成回答，以及它为什么有时会编造信息。",
       checks: [
-        "It explains next-token prediction without jargon.",
-        "It separates what the model learned in training from what you typed in the chat.",
-        "It gives one concrete reason a model can state something false with confidence.",
-        "A non-technical reader can follow it without asking you questions.",
+        "说明中无需使用术语也能解释下一个 Token 预测。",
+        "区分模型在训练中学到的内容与你在聊天中输入的内容。",
+        "给出一个具体原因，解释模型为什么可能自信地说出错误信息。",
+        "没有技术背景的读者也能独立读懂，不需要额外提问。",
       ],
     },
-    tutorPrompt:
-      "You are my tutor for understanding how large language models work. I am a beginner. Teach me one idea at a time: tokens, next-token prediction, pretraining, fine-tuning, attention, and why models hallucinate. After each idea, ask me one question to check I understood before moving on. If I get it wrong, explain it a different way. Don't use maths unless I ask for it.",
+    tutorPrompt: "你是我的大语言模型原理导师。我是初学者。请一次讲解一个概念：Token、下一个 Token 预测、预训练、微调、注意力机制，以及模型为什么会产生幻觉。每讲完一个概念，先问我一个问题检查理解，再继续。如果我答错，请换一种方式解释。除非我主动要求，否则不要使用数学公式。",
   },
   {
     id: "prompting",
@@ -128,16 +127,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Pick a task you do every week (a status update, an email reply, a summary). Write a reusable prompt for it, test it on three different real inputs, and keep a short log of what you changed and why.",
+        "选择一项每周都会做的任务（例如进度汇报、邮件回复或摘要）。为它编写可复用的提示词，用三个不同的真实输入进行测试，并简要记录修改内容及原因。",
       checks: [
-        "The prompt states the goal, the audience and the format of the output.",
+        "提示词明确说明目标、受众和输出格式。",
         "It includes at least one example of a good output.",
-        "You tested it on three different inputs, not just one.",
-        "Your log shows at least two revisions and the problem each one fixed.",
+        "至少使用三个不同输入进行测试，而不是只测试一次。",
+        "修改记录至少包含两轮迭代，以及每轮修复的问题。",
       ],
     },
-    tutorPrompt:
-      "You are a prompt-writing coach. I'll paste prompts I've written. For each one, tell me what is ambiguous, what context is missing, and what output format I should ask for. Then show me an improved version and explain each change in one line. Finally, give me two test inputs that would expose weaknesses in my prompt.",
+    tutorPrompt: "你是一名提示词写作教练。我会粘贴自己写的提示词。请指出其中的歧义、缺失的背景信息，以及应该要求什么输出格式。然后给出改进版本，并用一句话解释每项修改。最后提供两个能够暴露提示词缺陷的测试输入。",
   },
   {
     id: "everyday-ai",
@@ -172,7 +170,7 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Take one recurring piece of work (a weekly report, meeting notes, research for a decision) and redo it with an AI assistant. Write a short before-and-after note covering time saved, quality, and what you had to check by hand.",
+        "选择一项重复性工作（例如周报、会议纪要或决策研究），尝试使用 AI 助手重新完成。写一份简短的前后对比，记录节省的时间、质量变化，以及哪些内容仍需人工核查。",
       checks: [
         "You chose the task deliberately, using the Delegation questions.",
         "You used at least one feature beyond plain chat (a project, file upload, research mode or connector).",
@@ -180,8 +178,7 @@ export const paths: LearningPath[] = [
         "Your note says honestly whether you'll keep doing it this way.",
       ],
     },
-    tutorPrompt:
-      "Help me find where AI can save me time at work. Ask me about my role and my typical week, one question at a time. Then suggest three tasks I could hand to an AI assistant, ranked by value and risk. For each, tell me which assistant feature to use and what I must still check myself.",
+    tutorPrompt: "帮助我找出 AI 可以为日常工作节省时间的地方。每次问我一个问题，了解我的角色和典型工作周。然后按价值和风险排序，推荐三个可以交给 AI 助手的任务，并说明应使用哪些功能，以及哪些内容仍需我亲自核查。",
   },
   {
     id: "research",
@@ -227,16 +224,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Pick a real question you care about (a purchase, a health claim, a decision at work). Research it with an AI assistant, then write a one-page brief that you'd be comfortable sharing.",
+        "选择一个你真正关心的问题（例如购买决策、健康说法或工作决策），使用 AI 助手开展研究，再写一份你愿意分享的一页简报。",
       checks: [
         "Every key claim links to a source you opened yourself.",
         "You traced at least one claim back to its original source, not a summary of it.",
         "You noted at least one thing the AI got wrong or overstated.",
-        "The brief separates what's well supported from what's uncertain.",
+        "简报明确区分证据充分的结论与仍不确定的内容。",
       ],
     },
-    tutorPrompt:
-      "Coach me through researching a question with AI. Ask me for my question first. Then help me break it into sub-questions, suggest search queries, and, as I bring back answers and sources, quiz me using the SIFT moves: Stop, Investigate the source, Find better coverage, Trace claims to the original. Point out when I'm trusting a source too quickly.",
+    tutorPrompt: "指导我使用 AI 研究一个问题。先询问我的研究问题，再帮助我拆分子问题、提出搜索词。当我带回答案和来源时，请使用 SIFT 方法考查我：停止、调查来源、寻找更好的报道、追溯原始论据。指出我何时过快地相信某个来源。",
   },
   {
     id: "data-analysis",
@@ -270,7 +266,7 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Find a small public dataset (or export one of your own, such as a budget). Analyze it in pandas yourself, then ask an AI assistant the same questions and compare the answers.",
+        "找一个小型公开数据集（或导出自己的数据，例如预算表）。先用 Pandas 自己分析，再向 AI 助手提出相同问题，并比较两者结果。",
       checks: [
         "You documented how you handled missing values and duplicates.",
         "Your totals reconcile with the raw data.",
@@ -278,8 +274,7 @@ export const paths: LearningPath[] = [
         "Where your answer and the AI's differ, you explain why.",
       ],
     },
-    tutorPrompt:
-      "Be my data-analysis tutor. Generate a small CSV (about 15 rows) with a realistic mess in it: a duplicate row, a missing value, and one inconsistent category name. Ask me to clean it and compute a few totals in pandas, one step at a time. Check my code and answers, and don't reveal the solution until I've tried.",
+    tutorPrompt: "你是我的数据分析导师。生成一个约 15 行、包含真实数据问题的小型 CSV：重复行、缺失值和一个不一致的类别名称。一次布置一个 Pandas 清洗和统计任务。检查我的代码和答案，在我尝试之前不要直接公布解法。",
   },
   {
     id: "n8n-automation",
@@ -329,7 +324,7 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Automate one small, real chore: for example, collect new form responses into a spreadsheet and send yourself a daily summary. Run it for a few days before calling it done.",
+        "自动化一项真实的小任务，例如把新表单回复汇总到电子表格，并每天向自己发送摘要。连续运行几天，确认稳定后再算完成。",
       checks: [
         "It runs on a trigger or schedule, without you starting it.",
         "It calls at least one API or app and transforms the data in between.",
@@ -338,8 +333,7 @@ export const paths: LearningPath[] = [
         "It ran correctly on several days of real data.",
       ],
     },
-    tutorPrompt:
-      "Help me design my first n8n automation. Ask me what repetitive task I want to automate and which apps it involves, one question at a time. Then sketch the workflow as a list of nodes with what each one does, point out where it could fail, and tell me what to check in each node's output while I build it.",
+    tutorPrompt: "帮助我设计第一个 n8n 自动化流程。每次问我一个问题，了解想自动化的重复任务和涉及的应用。然后用节点列表画出工作流，说明每个节点的作用、可能失败的位置，以及构建时应该检查哪些输出。",
   },
   {
     id: "local-models",
@@ -373,16 +367,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Build a small local script that answers questions about a folder of your own text notes using a local model, with no data leaving your machine.",
+        "构建一个小型本地脚本，使用本地模型回答有关个人文本笔记文件夹的问题，确保数据不会离开自己的电脑。",
       checks: [
         "It runs with your network disconnected.",
-        "You can explain why you picked that model size for your hardware.",
+        "能够解释为什么根据自己的硬件选择了这一模型规模。",
         "It handles a question the notes can't answer without inventing one.",
         "You measured roughly how long a typical answer takes.",
       ],
     },
-    tutorPrompt:
-      "Help me run AI models locally. Ask me for my operating system, RAM and GPU first. Then recommend two model sizes I can realistically run, walk me through installing Ollama and running one, and help me write a short Python script that calls it. Explain any errors I paste in.",
+    tutorPrompt: "帮助我在本地运行 AI 模型。先询问我的操作系统、内存和 GPU，再推荐两个现实可运行的模型规模。指导我安装 Ollama、运行模型，并编写一个调用它的简短 Python 脚本。解释我贴出的错误信息。",
   },
   {
     id: "first-agent",
@@ -429,17 +422,16 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Build a narrowly scoped agent with at most three tools (for example, one that triages incoming support emails into categories and drafts replies). Run it against your test set and write down how often it gets things right.",
+        "构建一个范围明确、最多使用三个工具的智能体（例如将收到的客服邮件分类并起草回复）。使用测试集评估它，并记录任务完成的准确情况。",
       checks: [
-        "The agent's job and limits fit in two sentences.",
+        "能够用两句话说明智能体的任务和权限边界。",
         "Every tool has a clear description and does one thing.",
         "You ran at least five test cases and recorded the results.",
         "A failed API call is retried instead of crashing the run.",
         "Risky actions, like sending email, need human approval.",
       ],
     },
-    tutorPrompt:
-      "You are reviewing the design of my first AI agent. Ask me what task it does, which tools it has and what it is allowed to do on its own, one question at a time. Then point out the three most likely ways it will fail or be misused, and suggest a test case for each. Push back if the scope is too broad for a first agent.",
+    tutorPrompt: "你正在评审我设计的第一个 AI 智能体。每次问我一个问题，了解它的任务、工具，以及它可以自主执行的操作。然后指出最可能出现的三种失败或滥用方式，并为每种情况设计测试。如果范围对于第一个智能体来说过大，请明确提醒我。",
   },
   {
     id: "web-dev",
@@ -474,16 +466,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Build and publish a small personal site, such as a one-page portfolio or a page about a hobby, with at least one interactive element written in JavaScript.",
+        "构建并发布一个小型个人网站，例如单页作品集或兴趣介绍页面，并至少使用 JavaScript 实现一个交互功能。",
       checks: [
         "It's live at a public URL you can share.",
         "It works and stays readable on a phone.",
         "It has at least one interactive element you wrote or can fully explain.",
-        "You can explain what every file in the project does.",
+        "能够解释项目中每个文件的作用。",
       ],
     },
-    tutorPrompt:
-      "Be my web development tutor. I'm a beginner building my first website. Teach me HTML, CSS and JavaScript one small step at a time, with an exercise after each step. When I paste my code, point out mistakes and explain why, but let me fix them myself. Don't write the whole site for me.",
+    tutorPrompt: "你是我的 Web 开发导师。我是正在制作第一个网站的初学者。请用小步骤讲解 HTML、CSS 和 JavaScript，每一步安排一个练习。我贴出代码后，请指出错误并解释原因，但让我自己修复。不要直接替我写完整网站。",
   },
   {
     id: "code-with-agents",
@@ -517,16 +508,15 @@ export const paths: LearningPath[] = [
     ],
     project: {
       brief:
-        "Use a coding agent to make one real, reviewable change in a project you know: a bug fix, a small feature or a test suite. Commit it only after you have read and understood every line.",
+        "在一个你熟悉的项目中，让编程智能体完成一项真实且可审查的修改：修复 Bug、添加小功能或编写测试。只有在逐行阅读并理解所有改动后，才提交代码。",
       checks: [
         "The project has an instructions file (such as CLAUDE.md) describing how to build and test it.",
         "You reviewed a plan before the agent started editing.",
         "Tests or a manual check confirm the change works.",
-        "You can explain every line of the diff without the agent's help.",
+        "不依赖智能体帮助，也能解释代码差异中的每一行修改。",
       ],
     },
-    tutorPrompt:
-      "Coach me on working with an AI coding agent. Ask me about my project and what I want to change. Help me write a short project instructions file, then a clear task prompt with acceptance criteria. After I share the agent's plan or diff, tell me what to check before I accept it.",
+    tutorPrompt: "指导我使用 AI 编程智能体。先询问我的项目和希望修改的内容，帮助我编写简短的项目指令文件，再起草带验收标准的任务提示词。当我分享智能体的计划或代码差异后，告诉我在接受修改前需要检查什么。",
   },
 ];
 

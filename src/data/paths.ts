@@ -130,7 +130,7 @@ export const paths: LearningPath[] = [
         "选择一项每周都会做的任务（例如进度汇报、邮件回复或摘要）。为它编写可复用的提示词，用三个不同的真实输入进行测试，并简要记录修改内容及原因。",
       checks: [
         "提示词明确说明目标、受众和输出格式。",
-        "It includes at least one example of a good output.",
+        "提示词至少包含一个理想输出示例。",
         "至少使用三个不同输入进行测试，而不是只测试一次。",
         "修改记录至少包含两轮迭代，以及每轮修复的问题。",
       ],
@@ -172,10 +172,10 @@ export const paths: LearningPath[] = [
       brief:
         "选择一项重复性工作（例如周报、会议纪要或决策研究），尝试使用 AI 助手重新完成。写一份简短的前后对比，记录节省的时间、质量变化，以及哪些内容仍需人工核查。",
       checks: [
-        "You chose the task deliberately, using the Delegation questions.",
-        "You used at least one feature beyond plain chat (a project, file upload, research mode or connector).",
-        "You fact-checked the output and noted anything you corrected.",
-        "Your note says honestly whether you'll keep doing it this way.",
+        "你使用 Delegation（委派）相关问题，有意识地选择了适合交给 AI 的任务。",
+        "你至少使用了一项普通聊天之外的功能（项目、文件上传、研究模式或连接器）。",
+        "你核查了输出，并记录了自己修正的内容。",
+        "你的记录如实说明了今后是否会继续采用这种方式。",
       ],
     },
     tutorPrompt: "帮助我找出 AI 可以为日常工作节省时间的地方。每次问我一个问题，了解我的角色和典型工作周。然后按价值和风险排序，推荐三个可以交给 AI 助手的任务，并说明应使用哪些功能，以及哪些内容仍需我亲自核查。",
@@ -226,9 +226,9 @@ export const paths: LearningPath[] = [
       brief:
         "选择一个你真正关心的问题（例如购买决策、健康说法或工作决策），使用 AI 助手开展研究，再写一份你愿意分享的一页简报。",
       checks: [
-        "Every key claim links to a source you opened yourself.",
-        "You traced at least one claim back to its original source, not a summary of it.",
-        "You noted at least one thing the AI got wrong or overstated.",
+        "每个关键论断都链接到你亲自打开核查过的来源。",
+        "至少有一个论断被追溯到原始来源，而不是二手摘要。",
+        "你至少记录了一处 AI 出错或夸大表述的地方。",
         "简报明确区分证据充分的结论与仍不确定的内容。",
       ],
     },
@@ -268,10 +268,10 @@ export const paths: LearningPath[] = [
       brief:
         "找一个小型公开数据集（或导出自己的数据，例如预算表）。先用 Pandas 自己分析，再向 AI 助手提出相同问题，并比较两者结果。",
       checks: [
-        "You documented how you handled missing values and duplicates.",
-        "Your totals reconcile with the raw data.",
-        "You read the AI's code and found at least one assumption it made.",
-        "Where your answer and the AI's differ, you explain why.",
+        "你记录了缺失值和重复数据的处理方法。",
+        "汇总结果能够与原始数据核对一致。",
+        "你阅读了 AI 生成的代码，并发现了至少一项它采用的假设。",
+        "当你的答案与 AI 不同时，你能够解释差异原因。",
       ],
     },
     tutorPrompt: "你是我的数据分析导师。生成一个约 15 行、包含真实数据问题的小型 CSV：重复行、缺失值和一个不一致的类别名称。一次布置一个 Pandas 清洗和统计任务。检查我的代码和答案，在我尝试之前不要直接公布解法。",
@@ -326,11 +326,11 @@ export const paths: LearningPath[] = [
       brief:
         "自动化一项真实的小任务，例如把新表单回复汇总到电子表格，并每天向自己发送摘要。连续运行几天，确认稳定后再算完成。",
       checks: [
-        "It runs on a trigger or schedule, without you starting it.",
-        "It calls at least one API or app and transforms the data in between.",
-        "A failure notifies you instead of failing silently.",
-        "Anything irreversible needs your approval first.",
-        "It ran correctly on several days of real data.",
+        "工作流能够通过触发器或定时任务自动运行，无需手动启动。",
+        "工作流至少调用一个 API 或应用，并在中间完成数据转换。",
+        "发生故障时，工作流会通知你，而不是静默失败。",
+        "任何不可撤销的操作都必须先经过你的批准。",
+        "工作流已在连续数天的真实数据上正确运行。",
       ],
     },
     tutorPrompt: "帮助我设计第一个 n8n 自动化流程。每次问我一个问题，了解想自动化的重复任务和涉及的应用。然后用节点列表画出工作流，说明每个节点的作用、可能失败的位置，以及构建时应该检查哪些输出。",
@@ -369,10 +369,10 @@ export const paths: LearningPath[] = [
       brief:
         "构建一个小型本地脚本，使用本地模型回答有关个人文本笔记文件夹的问题，确保数据不会离开自己的电脑。",
       checks: [
-        "It runs with your network disconnected.",
+        "断开网络连接后，它仍能在本地运行。",
         "能够解释为什么根据自己的硬件选择了这一模型规模。",
-        "It handles a question the notes can't answer without inventing one.",
-        "You measured roughly how long a typical answer takes.",
+        "当笔记无法回答问题时，它能够明确说明，而不是编造答案。",
+        "你测量并记录了一次典型回答的大致耗时。",
       ],
     },
     tutorPrompt: "帮助我在本地运行 AI 模型。先询问我的操作系统、内存和 GPU，再推荐两个现实可运行的模型规模。指导我安装 Ollama、运行模型，并编写一个调用它的简短 Python 脚本。解释我贴出的错误信息。",
@@ -425,10 +425,10 @@ export const paths: LearningPath[] = [
         "构建一个范围明确、最多使用三个工具的智能体（例如将收到的客服邮件分类并起草回复）。使用测试集评估它，并记录任务完成的准确情况。",
       checks: [
         "能够用两句话说明智能体的任务和权限边界。",
-        "Every tool has a clear description and does one thing.",
-        "You ran at least five test cases and recorded the results.",
-        "A failed API call is retried instead of crashing the run.",
-        "Risky actions, like sending email, need human approval.",
+        "每个工具都有清晰的描述，并且只负责一项明确任务。",
+        "你至少运行了五个测试案例，并记录测试结果。",
+        "API 调用失败时会自动重试，而不是导致整个流程崩溃。",
+        "发送邮件等高风险操作必须经过人工批准。",
       ],
     },
     tutorPrompt: "你正在评审我设计的第一个 AI 智能体。每次问我一个问题，了解它的任务、工具，以及它可以自主执行的操作。然后指出最可能出现的三种失败或滥用方式，并为每种情况设计测试。如果范围对于第一个智能体来说过大，请明确提醒我。",
@@ -468,9 +468,9 @@ export const paths: LearningPath[] = [
       brief:
         "构建并发布一个小型个人网站，例如单页作品集或兴趣介绍页面，并至少使用 JavaScript 实现一个交互功能。",
       checks: [
-        "It's live at a public URL you can share.",
-        "It works and stays readable on a phone.",
-        "It has at least one interactive element you wrote or can fully explain.",
+        "网站已发布到可公开分享的 URL。",
+        "网站在手机上能够正常运行，内容也清晰易读。",
+        "网站至少包含一个由你编写或能够完整解释的交互元素。",
         "能够解释项目中每个文件的作用。",
       ],
     },
@@ -510,9 +510,9 @@ export const paths: LearningPath[] = [
       brief:
         "在一个你熟悉的项目中，让编程智能体完成一项真实且可审查的修改：修复 Bug、添加小功能或编写测试。只有在逐行阅读并理解所有改动后，才提交代码。",
       checks: [
-        "The project has an instructions file (such as CLAUDE.md) describing how to build and test it.",
-        "You reviewed a plan before the agent started editing.",
-        "Tests or a manual check confirm the change works.",
+        "项目包含说明文件（例如 CLAUDE.md），描述如何构建和测试项目。",
+        "在智能体开始修改代码前，你审查了它的执行计划。",
+        "测试或人工检查确认修改有效。",
         "不依赖智能体帮助，也能解释代码差异中的每一行修改。",
       ],
     },
@@ -537,5 +537,5 @@ export function getPath(id: string): LearningPath | undefined {
 }
 
 export function formatHours([min, max]: [number, number]): string {
-  return min === max ? `${min} h` : `${min}–${max} h`;
+  return min === max ? `${min} 小时` : `${min}–${max} 小时`;
 }

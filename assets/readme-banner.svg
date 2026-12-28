@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Everything AI/ML 中文版</title>
+  <desc id="desc">人工智能与机器学习学习资源地图，33 个主题板块，339 项精选资源。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b36"/>
+      <stop offset=".55" stop-color="#20245a"/>
+      <stop offset="1" stop-color="#40266c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#818cf8" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="390" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="95" r="260" fill="url(#glow)"/>
+  <g fill="none" stroke="#a5b4fc" stroke-opacity=".24" stroke-width="2">
+    <path d="M820 70 930 125 1045 65 1130 145 1010 245 870 220 820 70"/>
+    <path d="M930 125 1010 245 1130 145M870 220 930 125M1045 65 1010 245"/>
+  </g>
+  <g fill="#a5b4fc">
+    <circle cx="820" cy="70" r="7"/><circle cx="930" cy="125" r="9"/><circle cx="1045" cy="65" r="6"/>
+    <circle cx="1130" cy="145" r="8"/><circle cx="1010" cy="245" r="10"/><circle cx="870" cy="220" r="6"/>
+  </g>
+  <g transform="translate(76 62)">
+    <rect width="54" height="54" rx="16" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".2"/>
+    <path d="M27 10 32 21 44 27 32 33 27 44 21 33 10 27 21 21Z" fill="url(#accent)"/>
+    <circle cx="27" cy="27" r="5" fill="#fff"/>
+  </g>
+  <text x="76" y="166" fill="#c7d2fe" font-family="Arial,'Noto Sans SC',sans-serif" font-size="18" font-weight="700" letter-spacing="3">OPEN LEARNING MAP · CHINESE EDITION</text>
+  <text x="72" y="235" fill="#ffffff" font-family="Arial,'Noto Sans SC',sans-serif" font-size="55" font-weight="800">Everything AI/ML</text>
+  <text x="76" y="286" fill="#dbeafe" font-family="Arial,'Noto Sans SC',sans-serif" font-size="30" font-weight="600">人工智能与机器学习学习资源地图</text>
+  <text x="76" y="329" fill="#cbd5e1" font-family="Arial,'Noto Sans SC',sans-serif" font-size="17">从基础理论到生成式 AI、智能体工程与 MLOps，一站式探索优质学习资源。</text>
+  <g transform="translate(865 290)">
+    <rect width="130" height="62" rx="14" fill="#ffffff" fill-opacity=".10" stroke="#ffffff" stroke-opacity=".18"/>
+    <text x="65" y="29" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="24" font-weight="800">33</text>
+    <text x="65" y="49" text-anchor="middle" fill="#c7d2fe" font-family="Arial,'Noto Sans SC',sans-serif" font-size="13">主题板块</text>
+    <rect x="145" width="145" height="62" rx="14" fill="#ffffff" fill-opacity=".10" stroke="#ffffff" stroke-opacity=".18"/>
+    <text x="217" y="29" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="24" font-weight="800">339</text>
+    <text x="217" y="49" text-anchor="middle" fill="#c7d2fe" font-family="Arial,'Noto Sans SC',sans-serif" font-size="13">精选资源</text>
+  </g>
+</svg>

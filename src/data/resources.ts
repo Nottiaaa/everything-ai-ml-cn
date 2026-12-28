@@ -245,8 +245,8 @@ export const sections: Section[] = [
         resources: [
           { title: "GitHub – langchain-ai/langchain", url: "https://github.com/langchain-ai/langchain", description: "用于构建大语言模型驱动应用程序的开发框架。" },
           { title: "LangChain 官方文档", url: "https://python.langchain.com/docs/get_started/introduction", description: "LangChain 官方文档，学习构建基于大语言模型的应用。" },
-          { title: "LangChain for LLM Application Development – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/", description: "DeepLearning.AI 短课程，介绍如何使用 LangChain 构建大语言模型应用。" },
-          { title: "LangChain: Chat with Your Data – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/", description: "DeepLearning.AI 短课程，介绍如何使用 LangChain 构建检索增强生成（RAG）聊天机器人。" },
+          { title: "使用 LangChain 开发大语言模型应用（DeepLearning.AI）", url: "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/", description: "DeepLearning.AI 短课程，介绍如何使用 LangChain 构建大语言模型应用。" },
+          { title: "使用 LangChain 与自己的数据对话（DeepLearning.AI）", url: "https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/", description: "DeepLearning.AI 短课程，介绍如何使用 LangChain 构建检索增强生成（RAG）聊天机器人。" },
           { title: "使用 LangChain 实现函数调用、工具与智能体（DeepLearning.AI）", url: "https://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/", description: "DeepLearning.AI 短课程，介绍如何使用 LangChain 构建 AI 智能体。" },
         ],
       },
@@ -254,7 +254,7 @@ export const sections: Section[] = [
         heading: "LangGraph",
         resources: [
           { title: "GitHub – langchain-ai/langgraph", url: "https://github.com/langchain-ai/langgraph", description: "用于构建有状态、多角色大语言模型智能体工作流的开发库。" },
-          { title: "LangGraph Tutorials", url: "https://langchain-ai.github.io/langgraph/tutorials/introduction/", description: "LangGraph 官方教程，学习有状态、多步骤智能体工作流。" },
+          { title: "LangGraph 官方教程", url: "https://langchain-ai.github.io/langgraph/tutorials/introduction/", description: "LangGraph 官方教程，学习有状态、多步骤智能体工作流。" },
           { title: "AI Agents in LangGraph – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/", description: "DeepLearning.AI 短课程，介绍如何使用 LangGraph 构建 AI 智能体。" },
         ],
       },
@@ -262,7 +262,7 @@ export const sections: Section[] = [
         heading: "CrewAI",
         resources: [
           { title: "GitHub – crewAIInc/crewAI", url: "https://github.com/crewAIInc/crewAI", description: "用于编排多个具备不同角色的自主 AI 智能体的框架。" },
-          { title: "CrewAI Official Site", url: "https://www.crewai.com/", description: "CrewAI 官方网站，了解多智能体协作框架及其功能。" },
+          { title: "CrewAI 官方网站", url: "https://www.crewai.com/", description: "CrewAI 官方网站，了解多智能体协作框架及其功能。" },
           { title: "使用 crewAI 构建多智能体系统（DeepLearning.AI）", url: "https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/", description: "DeepLearning.AI 短课程，介绍如何使用 crewAI 构建多智能体系统。" },
           { title: "crewAI 多智能体实战与高级应用", url: "https://www.deeplearning.ai/short-courses/practical-multi-ai-agents-and-advanced-use-cases-with-crewai/", description: "DeepLearning.AI 进阶课程，介绍 crewAI 多智能体系统的高级应用场景。" },
         ],
@@ -270,14 +270,14 @@ export const sections: Section[] = [
       {
         heading: "Google 智能体开发套件（ADK）",
         resources: [
-          { title: "Google ADK Documentation", url: "https://google.github.io/adk-docs/", description: "Google Agent Development Kit（ADK）官方文档。" },
+          { title: "Google 智能体开发套件（ADK）官方文档", url: "https://google.github.io/adk-docs/", description: "Google Agent Development Kit（ADK）官方文档。" },
           { title: "GitHub – google/adk-python", url: "https://github.com/google/adk-python", description: "Google 智能体开发套件（ADK）的 Python 软件开发工具包。" },
         ],
       },
       {
         heading: "Agno（原名 Phidata）",
         resources: [
-          { title: "Agno Documentation – Agents", url: "https://docs.agno.com/introduction/agents", description: "Agno 智能体框架文档，介绍 Agent 的构建与编排。" },
+          { title: "Agno 智能体框架官方文档", url: "https://docs.agno.com/introduction/agents", description: "Agno 智能体框架文档，介绍 Agent 的构建与编排。" },
           { title: "GitHub – agno-agi/agno", url: "https://github.com/agno-agi/agno", description: "用于构建多智能体系统的轻量级框架。" },
         ],
       },
@@ -574,7 +574,7 @@ export const sections: Section[] = [
     resources: [
       { title: "PyTorch", url: "https://www.youtube.com/watch?v=V_xro1bcAuA", description: "PyTorch 深度学习框架入门视频，介绍其核心概念与基本使用方法。" },
       { title: "TensorFlow", url: "https://www.youtube.com/watch?v=tPYj3fFJGjk", description: "TensorFlow 深度学习框架入门视频，介绍其核心概念与基本使用方法。" },
-      { title: "TensorFlow Playground", url: "https://playground.tensorflow.org", description: "基于浏览器的神经网络实验工具，可交互调整网络结构与参数，观察模型训练效果。" },
+      { title: "TensorFlow 交互式神经网络实验平台", url: "https://playground.tensorflow.org", description: "基于浏览器的神经网络实验工具，可交互调整网络结构与参数，观察模型训练效果。" },
       { title: "Scikit-Learn", url: "https://scikit-learn.org/stable/getting_started.html", description: "scikit-learn 官方入门指南，介绍机器学习库的安装、基本用法与建模流程。" },
       { title: "XGBoost", url: "https://xgboost.readthedocs.io/en/latest/", description: "XGBoost 梯度提升库的官方文档，介绍算法原理、参数设置与实践方法。" },
       { title: "Keras", url: "https://keras.io/getting_started/", description: "Keras 深度学习 API 官方入门指南，介绍模型构建、训练与评估。" },
@@ -609,11 +609,11 @@ export const sections: Section[] = [
     id: "research-blogs",
     title: "研究博客",
     resources: [
-      { title: "OpenAI Blog", url: "https://openai.com/news/", description: "OpenAI 官方博客，发布研究进展、产品更新与技术文章。" },
-      { title: "Google DeepMind", url: "https://deepmind.google/discover/blog/", description: "Google DeepMind 官方研究与技术博客。" },
-      { title: "Google Research", url: "https://research.google/blog/", description: "Google Research 官方研究成果与技术文章。" },
+      { title: "OpenAI 官方博客", url: "https://openai.com/news/", description: "OpenAI 官方博客，发布研究进展、产品更新与技术文章。" },
+      { title: "Google DeepMind 官方博客", url: "https://deepmind.google/discover/blog/", description: "Google DeepMind 官方研究与技术博客。" },
+      { title: "Google Research 官方研究博客", url: "https://research.google/blog/", description: "Google Research 官方研究成果与技术文章。" },
       { title: "Apple ML Research", url: "https://machinelearning.apple.com/", description: "Apple 机器学习研究团队的论文与研究成果。" },
-      { title: "Amazon Science", url: "https://www.amazon.science/blog", description: "Amazon Science 发布的研究论文与技术进展。" },
+      { title: "Amazon Science 官方研究博客", url: "https://www.amazon.science/blog", description: "Amazon Science 发布的研究论文与技术进展。" },
       { title: "Microsoft AI", url: "https://www.microsoft.com/en-us/ai/blog/", description: "Microsoft AI 官方研究与产品技术动态。" },
       { title: "Meta AI Blog", url: "https://ai.meta.com/blog/", description: "Meta AI 官方研究与工程博客。" },
     ],
@@ -638,7 +638,7 @@ export const sections: Section[] = [
     resources: [
       { title: "r/LearnMachineLearning", url: "https://www.reddit.com/r/learnmachinelearning/", description: "Reddit 机器学习学习交流社区。" },
       { title: "Chip Huyen 的 MLOps 社区（Discord）", url: "https://discord.com/invite/dzh728c5t3", description: "围绕机器学习运维（MLOps）展开交流与讨论的 Discord 社区。" },
-      { title: "Hugging Face Discord", url: "https://discord.com/invite/hugging-face-879548962464493619", description: "Hugging Face 官方 Discord 社区。" },
+      { title: "Hugging Face 官方 Discord 社区", url: "https://discord.com/invite/hugging-face-879548962464493619", description: "Hugging Face 官方 Discord 社区。" },
     ],
   },
   {

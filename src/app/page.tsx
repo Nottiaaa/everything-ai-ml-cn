@@ -164,7 +164,7 @@ export default function Home() {
               </a>
             </p>
             <p>
-              Stay updated →{" "}
+              获取最新动态 →{" "}
               <a
                 href="https://savvymonk.substack.com/"
                 target="_blank"
@@ -212,7 +212,7 @@ export default function Home() {
                 className="hover:underline"
                 style={{ color: "var(--accent-text)" }}
               >
-                ☕ Buy me a coffee
+                ☕ 请作者喝杯咖啡
               </a>
             </p>
           </footer>

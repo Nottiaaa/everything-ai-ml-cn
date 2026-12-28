@@ -152,7 +152,7 @@ export default function Home() {
             style={{ borderColor: "var(--border)", color: "var(--text-muted)" }}
           >
             <p className="mb-2">
-              Built with ❤️ by{" "}
+              由 ❤️ 倾情构建，作者：{" "}
               <a
                 href="https://github.com/viveknaskar"
                 target="_blank"

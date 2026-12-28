@@ -69,7 +69,7 @@ function ResourceLink({ resource }: { resource: Resource }) {
       <p className="text-xs mt-auto pt-2 truncate" style={{ color: "var(--text-muted)" }}>
         {formatSource(resource.url)}
         <span aria-hidden> ↗</span>
-        <span className="sr-only"> (opens in a new tab)</span>
+        <span className="sr-only"> （在新标签页中打开）</span>
       </p>
     </a>
   );

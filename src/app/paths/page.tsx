@@ -8,13 +8,13 @@ import { paths, getPath, formatHours } from "@/data/paths";
 const SITE_URL = "https://everythingaiml.thedeveloperstory.com";
 
 export const metadata: Metadata = {
-  title: "Learning Paths – Everything AI/ML",
+  title: "AI/ML 学习路线 – Everything AI/ML",
   description:
-    "Free, guided AI 条学习路线: how LLMs work, prompting, everyday AI tools, research, data analysis, automation, local models, AI agents, web development and coding agents. Each path has steps, a project and an AI tutor prompt.",
+    "免费 AI 学习路线：涵盖大语言模型原理、提示词、日常 AI 工具、研究、数据分析、自动化、本地模型、智能体、Web 开发和 AI 编程智能体。每条路线均包含学习步骤、实践项目和 AI 导师提示词。",
   alternates: { canonical: `${SITE_URL}/paths` },
   openGraph: {
-    title: "Learning Paths – Everything AI/ML",
-    description: "Guided, free AI 条学习路线 with steps, a project and an AI tutor prompt.",
+    title: "AI/ML 学习路线 – Everything AI/ML",
+    description: "免费的 AI 学习路线，包含学习步骤、实践项目和 AI 导师提示词。",
     url: `${SITE_URL}/paths`,
   },
 };

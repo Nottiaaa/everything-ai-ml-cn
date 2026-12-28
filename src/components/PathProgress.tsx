@@ -150,7 +150,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
                   >
                     {step.resource.title}
                     <span aria-hidden> ↗</span>
-                    <span className="sr-only"> (opens in a new tab)</span>
+                    <span className="sr-only"> （在新标签页中打开）</span>
                   </a>
                   <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--text-secondary)" }}>
                     {step.focus}

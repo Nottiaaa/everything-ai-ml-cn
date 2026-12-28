@@ -1,36 +1,32 @@
 # Everything AI/ML 中文版
 
-> 面向人工智能、机器学习、生成式 AI 与智能体工程的中文学习资源地图。
+这是对上游 [viveknaskar/everything-ai-ml](https://github.com/viveknaskar/everything-ai-ml) 网站的中文本地化版本。
 
-**在线源码：** https://github.com/Nottiaaa/everything-ai-ml-cn  
-**上游项目：** https://github.com/viveknaskar/everything-ai-ml
+## 本项目的原则
 
-## 当前内容
+**保留原网站 UI，只翻译文字。**
 
-- 已导入上游全部 **33 个主题板块、26 个子主题和 339 项资源**。
-- 主题分类与导航已翻译为简体中文。
-- 已完成 79 项资源简介的中文翻译；其他条目暂时保留原文，避免错误翻译课程、论文或产品名称。
-- 保留全部上游资源 URL。
-- 提供中英文关键词搜索、主题导航和响应式网页布局。
-- 原项目源数据快照保存在 `upstream/resources.ts`，结构化目录位于 `data/catalogue.json`。
+- 保留上游 Next.js / React 组件结构、页面布局、颜色、字体、间距、卡片、侧边栏、交互与响应式行为。
+- 翻译导航、说明文字、资源标题/简介、学习路线、学习步骤和界面提示。
+- 保留原始资源链接、正式产品名、课程名、论文名及作者署名。
+- 原始样式文件 `src/app/globals.css` 未做视觉改动。
+- 网站部署使用 Next.js 静态导出，GitHub Pages 项目路径为 `/everything-ai-ml-cn`。
 
-## 本地预览
-
-直接用静态服务器打开项目根目录即可，例如：
+## 本地开发
 
 ```bash
-python -m http.server 8000
+npm ci
+NEXT_PUBLIC_BASE_PATH=/everything-ai-ml-cn npm run build
 ```
 
-然后访问 `http://localhost:8000`。
+Next.js 静态导出文件位于 `out/`。
 
-## 翻译原则
+## 部署
 
-1. 正式课程名、论文名、产品名保留英文原名，并在必要时补充中文译名。
-2. 资源简介以中文准确概述为主，不改变原始链接与资源归属。
-3. 尚未完成翻译的条目明确保留英文，不将其伪装成已翻译内容。
-4. 后续对照上游更新，维护资源变更与翻译状态。
+仓库包含 `.github/workflows/deploy.yml`。请在 GitHub 仓库 Settings → Pages → Build and deployment 中将 Source 设为 **GitHub Actions**。后续推送到 `main` 后会自动构建并部署。
 
 ## 来源与许可
 
-本项目基于 [viveknaskar/everything-ai-ml](https://github.com/viveknaskar/everything-ai-ml) 的公开资源目录进行中文整理。原项目作者为 Vivek Naskar。保留上游 MIT License 与署名信息；各外链资源仍归其原作者或发布机构所有。
+上游作者：Vivek Naskar  
+上游仓库：https://github.com/viveknaskar/everything-ai-ml  
+上游许可证：MIT。保留原项目 LICENSE 与署名信息；所有外链资源仍归原作者或发布机构所有。

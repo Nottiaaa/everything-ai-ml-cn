@@ -180,7 +180,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
             {path.project.brief}
           </p>
           <div className="text-xs font-semibold mb-1" style={{ color: "var(--text-muted)" }}>
-            You&apos;re done when
+            完成标准
           </div>
           <ul>
             {path.project.checks.map((check, i) => {
@@ -208,7 +208,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
       <section className="mb-12">
         <div className="flex items-center justify-between gap-4 mb-3">
           <h2 className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
-            Learn with an AI tutor
+            使用 AI 导师辅助学习
           </h2>
           <button
             type="button"

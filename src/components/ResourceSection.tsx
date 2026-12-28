@@ -19,7 +19,12 @@ function badgeStyle(badge: string) {
   };
 }
 
-function translateBadge(badge: string) {\n  const labels: Record<string, string> = { Easy: "简单", Medium: "中等", Hard: "困难", Beginner: "入门", Intermediate: "进阶", Advanced: "高级", NEW: "新内容" };\n  return labels[badge] ?? badge;\n}\n\nfunction ResourceLink({ resource }: { resource: Resource }) {
+function translateBadge(badge: string) {
+  const labels: Record<string, string> = { Easy: "简单", Medium: "中等", Hard: "困难", Beginner: "入门", Intermediate: "进阶", Advanced: "高级", NEW: "新内容" };
+  return labels[badge] ?? badge;
+}
+
+function ResourceLink({ resource }: { resource: Resource }) {
   return (
     <a
       href={resource.url}

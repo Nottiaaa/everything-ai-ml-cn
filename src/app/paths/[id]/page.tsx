@@ -57,7 +57,7 @@ export default async function PathPage({ params }: { params: Promise<Params> }) 
           <p className="flex items-center gap-2 text-sm font-semibold mb-3" style={{ color: "var(--text-secondary)" }}>
             <span aria-hidden className="w-3 h-3 rounded-full shrink-0" style={{ background: path.color }} />
             <span>
-              <span className="sr-only">Learning path: </span>
+              <span className="sr-only">学习路线：</span>
               {path.title}
             </span>
           </p>

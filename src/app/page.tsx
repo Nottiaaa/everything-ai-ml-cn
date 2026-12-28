@@ -172,7 +172,7 @@ export default function Home() {
                 className="hover:underline"
                 style={{ color: "var(--accent-text)" }}
               >
-                SavvyMonk Newsletter
+                SavvyMonk 邮件通讯
               </a>
               {" · "}
               <a
@@ -192,7 +192,7 @@ export default function Home() {
                 className="hover:underline"
                 style={{ color: "var(--accent-text)" }}
               >
-                Contribute
+                贡献资源
               </a>
               {" · "}
               <a
